@@ -1,8 +1,8 @@
 {
-  "weekOf": "2026-11-21",
-  "generatedAt": "2026-11-21T10:22:37.278Z",
+  "weekOf": "2026-11-30",
+  "generatedAt": "2026-11-30T07:35:59.187Z",
   "stats": {
-    "totalRelevant": 177,
+    "totalRelevant": 178,
     "totalSources": 63,
     "topTags": [
       {
@@ -15,7 +15,7 @@
       },
       {
         "tag": "Open Hardware",
-        "count": 46
+        "count": 47
       },
       {
         "tag": "Security",
@@ -153,8 +153,20 @@
         "zh": "AI 与加速器"
       },
       "icon": "brain",
-      "count": 26,
+      "count": 27,
       "items": [
+        {
+          "title": "OCP opens project-lead voting across ten contested projects",
+          "titleZh": "OCP 开放十个竞选项目的负责人投票",
+          "url": "https://www.opencompute.org/news/voting-is-open-ocp-project-lead-elections/",
+          "source": "Open Compute Project Foundation",
+          "tags": [
+            "OCP",
+            "Open Hardware",
+            "Governance"
+          ],
+          "publishedAt": "2026-11-20"
+        },
         {
           "title": "OCP maps AI data center power, cooling and grid-integration work",
           "titleZh": "OCP 梳理 AI 数据中心供电、冷却与电网协同技术",
@@ -190,18 +202,6 @@
             "Interoperability"
           ],
           "publishedAt": "2026-10-27"
-        },
-        {
-          "title": "OCP talk details Adam’s Bridge 3.0 architectural masking for PQC",
-          "titleZh": "OCP 技术录像详解 Adam’s Bridge 3.0 的后量子密码架构级掩码",
-          "url": "https://www.youtube.com/watch?v=j9tT2x9P3Kc",
-          "source": "Open Compute Project / Microsoft",
-          "tags": [
-            "PQC",
-            "ML-DSA",
-            "ML-KEM"
-          ],
-          "publishedAt": "2026-10-16"
         }
       ]
     },
@@ -1111,6 +1111,27 @@
       "highlightRank": 12,
       "titleZh": "Tenstorrent tt-metal v0.75.0 推进 Quasar、Blackhole、TT-NN 与模型流程",
       "summaryZh": "Tenstorrent 发布 tt-metal v0.75.0，这是其开放 AI accelerator stack 的最新正式版；更新覆盖 Quasar 与 Blackhole 的 LLK、Metalium、TT-NN 改动，SFPU accuracy 与 tiny-tile 支持、trace/fabric 改进、fused MoE 与 SDPA 修复，以及 Llama、Qwen、Kimi、Gemma、DeepSeek 等 workload 的 model bring-up。"
+    },
+    {
+      "title": "OCP opens project-lead voting across ten contested projects",
+      "url": "https://www.opencompute.org/news/voting-is-open-ocp-project-lead-elections/",
+      "source": "Open Compute Project Foundation",
+      "publishedAt": "2026-11-20",
+      "addedAt": "2026-11-30T07:35:59.042869+00:00",
+      "summary": "OCP has opened project-lead voting through December 20 across ten projects, including Security, Server, Networking and Cooling Environments. Eligibility is limited to OCP members involved in the respective project. The elected leads begin two-year terms in January 2027, giving contributors a defined role in open infrastructure governance.",
+      "author": "",
+      "relevanceScore": 5,
+      "tags": [
+        "OCP",
+        "Open Hardware",
+        "Governance"
+      ],
+      "language": "en",
+      "sourceTier": "official",
+      "reviewStatus": "curated",
+      "curated": true,
+      "titleZh": "OCP 开放十个竞选项目的负责人投票",
+      "summaryZh": "OCP 已开放十个项目的负责人选举投票，涵盖安全、服务器、网络及冷却环境等方向，截止日期为 12 月 20 日。投票资格限于参与相应项目的 OCP 成员。新负责人将于 2027 年 1 月开始两年任期，为贡献者参与开放基础设施治理提供明确渠道。"
     },
     {
       "title": "MemPool v0.7.0 adds DRAM co-simulation and L2 atomics",
