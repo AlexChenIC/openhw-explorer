@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "reviewedOn": "2026-11-29",
-  "digestUpdatedAt": "2026-11-21T10:22:37.278Z",
+  "reviewedOn": "2026-11-30",
+  "digestUpdatedAt": "2026-11-30T07:35:59.187Z",
   "pick": {
-    "url": "https://antmicro.com/blog/2026/11/automated-interconnect-generation-with-omnibus",
-    "selectedOn": "2026-11-23",
-    "expiresOn": "2026-11-30",
+    "url": "https://github.com/pulp-platform/mempool/releases/tag/v0.7.0",
+    "selectedOn": "2026-11-30",
+    "expiresOn": "2026-12-07",
     "reason": {
-      "en": "Connects YAML interconnect specifications to generated RTL and concrete Pytest, cocotb and Verilator checks, offering a practical path for repeatable SoC integration.",
-      "zh": "将 YAML 互连规格、RTL 生成与具体的 Pytest、cocotb 和 Verilator 检查串联起来，为可重复的 SoC 集成提供实用流程。"
+      "en": "DRAMsys 5.0 co-simulation, L2 atomics and FENCE support give RISC-V manycore developers concrete additions for memory-system simulation and software integration.",
+      "zh": "DRAMsys 5.0 协同仿真、L2 原子操作及 FENCE 支持，为 RISC-V 众核开发者提供具体的存储系统仿真与软件集成能力。"
     }
   }
 }
