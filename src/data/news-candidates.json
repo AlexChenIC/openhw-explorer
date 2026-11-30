@@ -1,24 +1,40 @@
 {
   "_meta": {
-    "generatedAt": "2026-08-11T07:49:33.181Z",
+    "generatedAt": "2026-11-30T10:00:01.612Z",
     "lookbackDays": 45,
     "openHwActivityDays": 14,
-    "totalCandidates": 29,
-    "sourceCount": 9,
+    "totalCandidates": 37,
+    "sourceCount": 18,
     "reviewWorkflow": "Review candidates, verify source facts, copy selected items into src/data/curated-news.json, then run npm run build-news."
   },
   "sources": [
     {
       "source": "Antmicro Blog",
-      "count": 5
+      "count": 4
+    },
+    {
+      "source": "Apache TVM Blog",
+      "count": 1
     },
     {
       "source": "CHIPS Alliance / Caliptra MCU SW (GitHub)",
       "count": 1
     },
     {
+      "source": "CHIPS Alliance / Caliptra SW (GitHub)",
+      "count": 2
+    },
+    {
+      "source": "CHIPS Alliance / Chisel (GitHub)",
+      "count": 1
+    },
+    {
       "source": "CHIPS Alliance Blog",
-      "count": 6
+      "count": 1
+    },
+    {
+      "source": "FOSSi Foundation",
+      "count": 1
     },
     {
       "source": "LLVM / CIRCT (GitHub)",
@@ -26,96 +42,66 @@
     },
     {
       "source": "lowRISC Newsroom",
-      "count": 4
+      "count": 3
     },
     {
       "source": "MLCommons",
-      "count": 5
+      "count": 4
+    },
+    {
+      "source": "Open Compute Project News",
+      "count": 6
+    },
+    {
+      "source": "OpenHW / cv-hpdcache (GitHub)",
+      "count": 1
+    },
+    {
+      "source": "OpenHW / Eclipse announcements",
+      "count": 1
+    },
+    {
+      "source": "PULP Platform / MemPool (GitHub)",
+      "count": 1
     },
     {
       "source": "RISC-V International news",
-      "count": 2
+      "count": 4
     },
     {
       "source": "RISC-V ISA Manual (GitHub)",
       "count": 2
     },
     {
+      "source": "Tenstorrent / TT-Metalium (GitHub)",
+      "count": 1
+    },
+    {
       "source": "YosysHQ / Yosys (GitHub)",
-      "count": 2
+      "count": 1
     }
   ],
   "items": [
     {
-      "title": "Tampere University Joins OpenTitan Coalition to Advance RISC-V SoC Security and Open-Source Silicon Research",
-      "url": "https://lowrisc.org/news/tampere-university-joins-opentitan-coalition-to-advance-risc-v-soc-security-and-open-source-silicon-research/",
-      "source": "lowRISC Newsroom",
-      "sourceType": "web-page",
-      "sourceTier": "official",
-      "publishedAt": "2026-07-10T08:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 14,
-      "tags": [
-        "lowRISC",
-        "OpenTitan",
-        "RISC-V",
-        "SoC/IP",
-        "Security"
-      ],
-      "suggestedAudience": [
-        "openhw-riscv",
-        "security",
-        "soc-ip"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "Dual-core Lockstep in the VeeR EL2 RISC-V core for safety-critical applications and side-channel access mitigation in Caliptra RoT",
-      "url": "https://www.chipsalliance.org/news/implementing-dual-core-lockstep-in-the-veer-el2-risc-v-core/",
-      "source": "CHIPS Alliance Blog",
-      "sourceType": "web-page",
-      "sourceTier": "official",
-      "publishedAt": "2026-06-28T22:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 13,
-      "tags": [
-        "CHIPS Alliance",
-        "Open Silicon",
-        "project-update",
-        "caliptra",
-        "veer",
-        "RISC-V",
-        "Caliptra",
-        "VeeR"
-      ],
-      "suggestedAudience": [
-        "openhw-riscv",
-        "security",
-        "soc-ip"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "I3C comes to OpenTitan Earl Grey 2",
-      "url": "https://lowrisc.org/news/i3c-comes-to-opentitan-earl-grey-2/",
+      "title": "Memory safety where it matters most: CHERI for OpenTitan",
+      "url": "https://lowrisc.org/news/memory-safety-where-it-matters-most-cheri-for-opentitan/",
       "source": "lowRISC Newsroom",
       "sourceType": "rss",
       "sourceTier": "official",
-      "publishedAt": "2026-07-30T08:00:00.000Z",
-      "summary": "OpenTitan Earl Grey 2 introduces a standards-compliant I3C controller and target block for discrete Root of Trust SoCs, with SDR and HDR-DDR support, low-power target-side logic, and deep-sleep wake handling.",
+      "publishedAt": "2026-10-22T08:00:00.000Z",
+      "summary": "OpenTitan® is extending the Ibex® processor to support CHERI, leveraging the CHERIoT RISC-V instruction set architecture, to significantly improve memory safety and enable scalable compartmentalization within its silicon...",
       "author": "lowrisc_admin",
-      "relevanceScore": 9,
+      "relevanceScore": 16,
       "tags": [
         "lowRISC",
         "OpenTitan",
         "Open Silicon",
-        "I3C"
+        "RISC-V",
+        "Ibex",
+        "CHERI"
       ],
       "suggestedAudience": [
+        "openhw-riscv",
         "security",
         "soc-ip"
       ],
@@ -123,19 +109,20 @@
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "OpenTitan Earl Grey 2 to support CHERI and PQC",
-      "url": "https://lowrisc.org/news/opentitan-earl-grey-2-to-support-cheri-and-pqc/",
+      "title": "Graz University of Technology Joins OpenTitan Coalition to Advance Open-Source Silicon Security",
+      "url": "https://lowrisc.org/news/graz-university-of-technology-joins-opentitan-coalition-to-advance-open-source-silicon-security/",
       "source": "lowRISC Newsroom",
-      "sourceType": "web-page",
+      "sourceType": "rss",
       "sourceTier": "official",
-      "publishedAt": "2026-07-14T08:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 9,
+      "publishedAt": "2026-11-17T09:00:00.000Z",
+      "summary": "The post Graz University of Technology Joins OpenTitan Coalition to Advance Open-Source Silicon Security appeared first on lowRISC .",
+      "author": "lowrisc_admin",
+      "relevanceScore": 11,
       "tags": [
         "lowRISC",
         "OpenTitan",
-        "CHERI"
+        "Open Silicon",
+        "Security"
       ],
       "suggestedAudience": [
         "security"
@@ -144,154 +131,59 @@
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "RISC-V Edge Inference for Real-Time Eye-Movement Control on GAPses Smart Glasses",
-      "url": "https://riscv.org/blog/risc-v-edge-inference-for-real-time-eye-movement-control-on-gapses-smart-glasses/",
-      "source": "RISC-V International news",
-      "sourceType": "rss",
-      "sourceTier": "official",
-      "publishedAt": "2026-07-07T10:25:40.000Z",
-      "summary": "The post RISC-V Edge Inference for Real-Time Eye-Movement Control on GAPses Smart Glasses appeared first on RISC-V International .",
-      "author": "RISC-V International Staff",
-      "relevanceScore": 9,
-      "tags": [
-        "RISC-V",
-        "LLM"
-      ],
-      "suggestedAudience": [
-        "openhw-riscv",
-        "ai-accelerators"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "Call for Submission: Edge Agentic Inference Benchmark for MLPerf Inference v6.1",
-      "url": "https://mlcommons.org/2026/07/mlperf-inference-v61-edge-agentic/",
-      "source": "MLCommons",
-      "sourceType": "rss",
-      "sourceTier": "trusted",
-      "publishedAt": "2026-07-09T14:45:00.000Z",
-      "summary": "Benchmarking Multi-Turn Agentic LLMs on a Single Edge Accelerator The post Call for Submission: Edge Agentic Inference Benchmark for MLPerf Inference v6.1 appeared first on MLCommons .",
-      "author": "MLCommons",
-      "relevanceScore": 8,
-      "tags": [
-        "MLCommons",
-        "Benchmarking",
-        "MLPerf",
-        "LLM",
-        "Accelerator"
-      ],
-      "suggestedAudience": [
-        "ai-accelerators"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "Simulation-driven development of SoCs accelerated with Google's Coral NPU using Renode and Verilator",
-      "url": "https://antmicro.com/blog/2026/07/renode-and-verilator-for-coral-npu",
+      "title": "A fully open source RISC-V verification flow with RISCV-DV-compatibility in Verilator for faster agentic verification",
+      "url": "https://antmicro.com/blog/2026/11/riscv-dv-compatibility-in-verilator-for-faster-agentic-verification",
       "source": "Antmicro Blog",
       "sourceType": "rss",
       "sourceTier": "trusted",
-      "publishedAt": "2026-07-01T00:00:00.000Z",
+      "publishedAt": "2026-11-06T00:00:00.000Z",
       "summary": "",
       "author": "",
-      "relevanceScore": 8,
+      "relevanceScore": 10,
       "tags": [
         "Antmicro",
         "Open Hardware",
-        "Accelerator",
+        "RISC-V",
         "Verilator",
-        "EDA"
+        "Verification"
       ],
       "suggestedAudience": [
-        "ai-accelerators",
-        "eda-tools",
-        "soc-ip"
+        "openhw-riscv",
+        "verification",
+        "eda-tools"
       ],
       "reviewStatus": "candidate",
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "Initial implementation of four-state logic in the open source Verilator RTL simulator",
-      "url": "https://www.chipsalliance.org/news/initial-implementation-verilator/",
-      "source": "CHIPS Alliance Blog",
-      "sourceType": "web-page",
+      "title": "lowRISC Welcomes Queen’s University Belfast to the OpenTitan Open-Source Silicon Project",
+      "url": "https://lowrisc.org/news/lowrisc-welcomes-queens-university-belfast-to-the-opentitan-open-source-silicon-project/",
+      "source": "lowRISC Newsroom",
+      "sourceType": "rss",
       "sourceTier": "official",
-      "publishedAt": "2026-07-21T22:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 7,
+      "publishedAt": "2026-11-10T09:00:00.000Z",
+      "summary": "The post lowRISC Welcomes Queen’s University Belfast to the OpenTitan Open-Source Silicon Project appeared first on lowRISC .",
+      "author": "lowrisc_admin",
+      "relevanceScore": 9,
       "tags": [
-        "CHIPS Alliance",
-        "Open Silicon",
-        "verilator",
-        "Verilator",
-        "SoC/IP"
+        "lowRISC",
+        "OpenTitan",
+        "Open Silicon"
       ],
       "suggestedAudience": [
-        "eda-tools",
-        "soc-ip"
+        "security"
       ],
       "reviewStatus": "candidate",
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "CHIPS Alliance at the DAC 2026 Open Source EDA Birds-of-a-Feather Session",
-      "url": "https://www.chipsalliance.org/news/chips-alliance-dac-2026-open-source-eda-bof/",
-      "source": "CHIPS Alliance Blog",
-      "sourceType": "web-page",
-      "sourceTier": "official",
-      "publishedAt": "2026-07-20T22:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 7,
-      "tags": [
-        "CHIPS Alliance",
-        "Open Silicon",
-        "announcement",
-        "dac",
-        "events",
-        "EDA"
-      ],
-      "suggestedAudience": [
-        "eda-tools",
-        "soc-ip"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "CHIPS Alliance Developer Spotlight: Stefano Righi, Chief Security Architect, AMI",
-      "url": "https://www.chipsalliance.org/news/spotlight-stefano-righi/",
-      "source": "CHIPS Alliance Blog",
-      "sourceType": "web-page",
-      "sourceTier": "official",
-      "publishedAt": "2026-06-28T22:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 7,
-      "tags": [
-        "CHIPS Alliance",
-        "Open Silicon",
-        "Developer Spotlight",
-        "Security"
-      ],
-      "suggestedAudience": [
-        "security",
-        "soc-ip"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "riscv/riscv-isa-manual release: Release riscv-isa-release-ba25a36-2026-08-04",
-      "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-ba25a36-2026-08-04",
+      "title": "riscv/riscv-isa-manual release: Release riscv-isa-release-7f662cf-2026-11-29",
+      "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-7f662cf-2026-11-29",
       "source": "RISC-V ISA Manual (GitHub)",
       "sourceType": "github-release",
       "sourceTier": "official",
-      "publishedAt": "2026-08-04T12:28:32.000Z",
-      "summary": "This release was created by: wmat Release of RISC-V ISA, built from commit ba25a36, is now available. ## What's Changed * Fix Encoding of satp MODE field table formatting. by @wmat in https://github.com/riscv/riscv-isa-m...",
+      "publishedAt": "2026-11-29T09:07:27.000Z",
+      "summary": "This release was created by: aswaterman Release of RISC-V ISA, built from commit 7f662cf, is now available. ## What's Changed * Zc: restore dependency statements and fix three leftovers by @youzi27 in https://github.com/...",
       "author": "github-actions[bot]",
       "relevanceScore": 6,
       "tags": [
@@ -306,36 +198,13 @@
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "CHIPS Alliance Developer Spotlight - Mehdi Saligane on Rethinking Chip Design in the AI Era",
-      "url": "https://www.chipsalliance.org/news/mehdi-saligane-spotlight/",
-      "source": "CHIPS Alliance Blog",
-      "sourceType": "web-page",
-      "sourceTier": "official",
-      "publishedAt": "2026-08-02T22:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 6,
-      "tags": [
-        "CHIPS Alliance",
-        "Open Silicon",
-        "Developer Spotlight",
-        "AI"
-      ],
-      "suggestedAudience": [
-        "ai-accelerators",
-        "soc-ip"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "riscv/riscv-isa-manual release: Release riscv-isa-release-310a111-2026-07-29",
-      "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-310a111-2026-07-29",
+      "title": "riscv/riscv-isa-manual release: Release riscv-isa-release-a48c641-2026-11-29",
+      "url": "https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-a48c641-2026-11-29",
       "source": "RISC-V ISA Manual (GitHub)",
       "sourceType": "github-release",
       "sourceTier": "official",
-      "publishedAt": "2026-07-29T15:59:18.000Z",
-      "summary": "This release was created by: wmat Release of RISC-V ISA, built from commit 310a111, is now available. ## What's Changed * Make the workflow callable from other repos by @wmat in https://github.com/riscv/riscv-isa-manual/...",
+      "publishedAt": "2026-11-29T07:18:23.000Z",
+      "summary": "This release was created by: aswaterman Release of RISC-V ISA, built from commit a48c641, is now available. ## What's Changed * RVA22: match the Sstvala description of the other profiles by @youzi27 in https://github.com...",
       "author": "github-actions[bot]",
       "relevanceScore": 6,
       "tags": [
@@ -350,13 +219,13 @@
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "Conflict to Compliance: RISC-V Extension Migration Across Spec, HW, and SW",
-      "url": "https://riscv.org/blog/conflict-to-compliance-risc-v-extension-migration-across-spec-hw-and-sw/",
+      "title": "And the 2026 RISC-V Advocate of the Year Is…",
+      "url": "https://riscv.org/blog/2026-advocate-year/",
       "source": "RISC-V International news",
       "sourceType": "rss",
       "sourceTier": "official",
-      "publishedAt": "2026-07-29T08:46:17.000Z",
-      "summary": "The post Conflict to Compliance: RISC-V Extension Migration Across Spec, HW, and SW appeared first on RISC-V International .",
+      "publishedAt": "2026-11-26T07:58:18.000Z",
+      "summary": "The post And the 2026 RISC-V Advocate of the Year Is… appeared first on RISC-V International .",
       "author": "RISC-V International Staff",
       "relevanceScore": 6,
       "tags": [
@@ -369,14 +238,59 @@
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "chipsalliance/caliptra-mcu-sw release: rom-sdk-2.0.1",
-      "url": "https://github.com/chipsalliance/caliptra-mcu-sw/releases/tag/rom-sdk-2.0.1",
+      "title": "pulp-platform/mempool release: v0.7.0",
+      "url": "https://github.com/pulp-platform/mempool/releases/tag/v0.7.0",
+      "source": "PULP Platform / MemPool (GitHub)",
+      "sourceType": "github-release",
+      "sourceTier": "trusted",
+      "publishedAt": "2026-11-20T13:00:10.000Z",
+      "summary": "### Added - Add `apb` dependency of version 0.2.4 - Add support for the `FENCE` instruction - Add support for DRAMsys5.0 co-simulation - Add support for atomics in L2 ### Changes - Activate the division and square root u...",
+      "author": "mbertuletti",
+      "relevanceScore": 6,
+      "tags": [
+        "PULP",
+        "RISC-V",
+        "Manycore",
+        "Accelerator",
+        "EDA"
+      ],
+      "suggestedAudience": [
+        "openhw-riscv",
+        "ai-accelerators",
+        "eda-tools",
+        "soc-ip"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "V Questions with… Infineon's Thomas Schneid on the Launch of the AURIX™ RC1 RISC-V Microcontroller Family",
+      "url": "https://riscv.org/blog/v-questions-with-infineon-thomas-schneid/",
+      "source": "RISC-V International news",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-11-19T12:53:36.000Z",
+      "summary": "Infineon’s Thomas Schneid answers our questions about what the chipmaker’s RISC-V-based AURIX RC1 family means for automakers developing their latest vehicle platforms. The post V Questions with… Infineon's Thomas Schnei...",
+      "author": "James De Vile",
+      "relevanceScore": 6,
+      "tags": [
+        "RISC-V"
+      ],
+      "suggestedAudience": [
+        "openhw-riscv"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "chipsalliance/caliptra-mcu-sw release: rom-sdk-2.0.2 rt-sdk-2.0.1",
+      "url": "https://github.com/chipsalliance/caliptra-mcu-sw/releases/tag/rom-sdk-2.0.2",
       "source": "CHIPS Alliance / Caliptra MCU SW (GitHub)",
       "sourceType": "github-release",
       "sourceTier": "official",
-      "publishedAt": "2026-07-10T15:56:16.000Z",
-      "summary": "This release updates the MCU ROM SDK for Caliptra 2.0 with changes merged since [`rom-sdk-2.0.0`](https://github.com/chipsalliance/caliptra-mcu-sw/releases/tag/rom-sdk-2.0.0). This is a reference source release. No prebu...",
-      "author": "mhatrevi",
+      "publishedAt": "2026-11-18T03:44:05.000Z",
+      "summary": "This is a combined release of MCU ROM 2.0.2 and Runtime firmware 2.0.1. ## What's Changed * spdm: HEARTBEAT / HEARTBEAT_ACK with watchdog by @TimMarkey in https://github.com/chipsalliance/caliptra-mcu-sw/pull/1927 * spdm...",
+      "author": "parvathib",
       "relevanceScore": 6,
       "tags": [
         "Caliptra",
@@ -395,19 +309,173 @@
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "Agentic Inference for MLPerf Inference",
-      "url": "https://mlcommons.org/2026/07/agentic-inference-for-mlperf-inference/",
+      "title": "V Questions with… InspireSemi's Doug Norton and EPCC's Dr. Nick Brown, Representing RISC-V at SC26",
+      "url": "https://riscv.org/blog/v-questions-with-doug-norton-nick-brown/",
+      "source": "RISC-V International news",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-11-17T11:40:16.000Z",
+      "summary": "Doug Norton and Dr. Nick Brown explore how far RISC-V has come in high-performance computing, what lies ahead, and what they hope to see at SC26. The post V Questions with… InspireSemi's Doug Norton and EPCC's Dr. Nick B...",
+      "author": "James De Vile",
+      "relevanceScore": 6,
+      "tags": [
+        "RISC-V"
+      ],
+      "suggestedAudience": [
+        "openhw-riscv"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "chipsalliance/caliptra-sw release: fw-2.1.5",
+      "url": "https://github.com/chipsalliance/caliptra-sw/releases/tag/fw-2.1.5",
+      "source": "CHIPS Alliance / Caliptra SW (GitHub)",
+      "sourceType": "github-release",
+      "sourceTier": "official",
+      "publishedAt": "2026-11-10T16:55:21.000Z",
+      "summary": "## Runtime Changes — 2.1.5 Changes since **fw-2.1.4**. ### Features - Add `CM_KEY_GEN` to generate encrypted keys from internal entropy without exposing plaintext key material. ([#4188](https://github.com/chipsalliance/c...",
+      "author": "github-actions[bot]",
+      "relevanceScore": 6,
+      "tags": [
+        "Caliptra",
+        "Root of Trust",
+        "Security",
+        "Firmware",
+        "ROM"
+      ],
+      "suggestedAudience": [
+        "security",
+        "soc-ip"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "chipsalliance/caliptra-sw release: rt-1.3.1",
+      "url": "https://github.com/chipsalliance/caliptra-sw/releases/tag/rt-1.3.1",
+      "source": "CHIPS Alliance / Caliptra SW (GitHub)",
+      "sourceType": "github-release",
+      "sourceTier": "official",
+      "publishedAt": "2026-10-27T18:17:44.000Z",
+      "summary": "## Caliptra Runtime/FMC 1.3.1 Release Notes Release notes for changes introduced since fw-1.3.0 ### Features - Added `GET_ATTESTED_PQ_CSR` mailbox command - Restricted `EXTEND_PCR` to PL0 callers and permitted PL0 caller...",
+      "author": "github-actions[bot]",
+      "relevanceScore": 6,
+      "tags": [
+        "Caliptra",
+        "Root of Trust",
+        "Security",
+        "Firmware",
+        "ROM"
+      ],
+      "suggestedAudience": [
+        "security",
+        "soc-ip"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments",
+      "url": "https://riscv.org/blog/socmake-modular-risc-v-socs-for-radiation-harsh-and-safety-critical-environments/",
+      "source": "RISC-V International news",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-10-20T09:46:58.000Z",
+      "summary": "The post SoCMake: Modular RISC-V SoCs for Radiation-Harsh and Safety-Critical Environments appeared first on RISC-V International .",
+      "author": "RISC-V International Staff",
+      "relevanceScore": 6,
+      "tags": [
+        "RISC-V"
+      ],
+      "suggestedAudience": [
+        "openhw-riscv",
+        "soc-ip"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "chipsalliance/chisel release: Chisel v7.17.0",
+      "url": "https://github.com/chipsalliance/chisel/releases/tag/v7.17.0",
+      "source": "CHIPS Alliance / Chisel (GitHub)",
+      "sourceType": "github-release",
+      "sourceTier": "official",
+      "publishedAt": "2026-11-18T21:27:10.000Z",
+      "summary": "## Highlights Maven Central started imposing [publishing limits](https://central.sonatype.org/publish/maven-central-publishing-limits/) which has forced us to stop re-publishing firtool artifacts to Maven. The last versi...",
+      "author": "jackkoenig",
+      "relevanceScore": 5,
+      "tags": [
+        "Chisel",
+        "Hardware Construction",
+        "SoC",
+        "CIRCT"
+      ],
+      "suggestedAudience": [
+        "soc-ip"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "tenstorrent/tt-metal release: v0.82.0",
+      "url": "https://github.com/tenstorrent/tt-metal/releases/tag/v0.82.0",
+      "source": "Tenstorrent / TT-Metalium (GitHub)",
+      "sourceType": "github-release",
+      "sourceTier": "trusted",
+      "publishedAt": "2026-11-17T01:55:26.000Z",
+      "summary": "> [!NOTE] > > If you are installing from a release, please refer to the README, INSTALLATION instructions, and any other documentation packaged with the release, not on the main branch. There may be differences between t...",
+      "author": "github-actions[bot]",
+      "relevanceScore": 5,
+      "tags": [
+        "Tenstorrent",
+        "AI",
+        "LLM",
+        "Accelerator",
+        "RISC-V"
+      ],
+      "suggestedAudience": [
+        "openhw-riscv",
+        "ai-accelerators"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "CHIPS Alliance at ORConf 2026 Recap",
+      "url": "https://www.chipsalliance.org/news/orconf-recap-2026/",
+      "source": "CHIPS Alliance Blog",
+      "sourceType": "web-page",
+      "sourceTier": "official",
+      "publishedAt": "2026-11-11T00:00:00.000Z",
+      "summary": "",
+      "author": "",
+      "relevanceScore": 5,
+      "tags": [
+        "CHIPS Alliance",
+        "Open Silicon",
+        "events"
+      ],
+      "suggestedAudience": [
+        "soc-ip"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "AILuminate Jailbreak in 2026: from attack taxonomy to official results in nine months",
+      "url": "https://mlcommons.org/2026/11/ailuminate-jailbreak-2026-official-results/",
       "source": "MLCommons",
       "sourceType": "rss",
       "sourceTier": "trusted",
-      "publishedAt": "2026-07-08T14:40:00.000Z",
-      "summary": "A new multi-turn benchmark for measuring LLM serving systems under growing context, and closed-loop agent workflows. The post Agentic Inference for MLPerf Inference appeared first on MLCommons .",
-      "author": "MLCommons",
-      "relevanceScore": 6,
+      "publishedAt": "2026-11-25T16:40:42.000Z",
+      "summary": "In nine months, MLCommons took AILuminate Jailbreak from a public taxonomy of attacks to official results for 18 open-weight AI systems. The results show that publicly known single-turn jailbreaks still work: every syste...",
+      "author": "lori@mlcommons.org",
+      "relevanceScore": 4,
       "tags": [
         "MLCommons",
         "Benchmarking",
-        "MLPerf",
+        "AI",
         "LLM"
       ],
       "suggestedAudience": [
@@ -417,208 +485,13 @@
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "AMI Joins OpenTitan Coalition to Enable New Use Cases and Applications",
-      "url": "https://lowrisc.org/news/ami-joins-opentitan-coalition-to-enable-new-use-cases-and-applications/",
-      "source": "lowRISC Newsroom",
-      "sourceType": "web-page",
-      "sourceTier": "official",
-      "publishedAt": "2026-07-07T08:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 6,
-      "tags": [
-        "lowRISC",
-        "OpenTitan"
-      ],
-      "suggestedAudience": [
-        "security"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "MedPerf Meets Google Cloud Confidential Computing: Secure AI Benchmarking for Brain Tumor Research",
-      "url": "https://mlcommons.org/2026/07/medperf-google-cloud-confidential/",
+      "title": "Testing AI Exactly How It’s Used: MLPerf Endpoints v1.0",
+      "url": "https://mlcommons.org/2026/11/mlperf-endpoints-how-to-submit/",
       "source": "MLCommons",
       "sourceType": "rss",
       "sourceTier": "trusted",
-      "publishedAt": "2026-07-22T16:24:26.000Z",
-      "summary": "At Google Cloud Next 2026 in Las Vegas, MLCommons and Google Cloud demonstrated a powerful new capability for trustworthy medical AI - one that protects patient data, model IP, and benchmark integrity all at once. The po...",
-      "author": "MLCommons",
-      "relevanceScore": 5,
-      "tags": [
-        "MLCommons",
-        "Benchmarking",
-        "AI",
-        "SoC/IP",
-        "Security"
-      ],
-      "suggestedAudience": [
-        "ai-accelerators",
-        "security",
-        "soc-ip"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "Qualcomm Joins CHIPS Alliance as Platinum Member",
-      "url": "https://www.chipsalliance.org/news/qualcomm-new-member-blog/",
-      "source": "CHIPS Alliance Blog",
-      "sourceType": "web-page",
-      "sourceTier": "official",
-      "publishedAt": "2026-07-15T22:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 5,
-      "tags": [
-        "CHIPS Alliance",
-        "Open Silicon"
-      ],
-      "suggestedAudience": [
-        "soc-ip"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "COSMIC - CHERI Mocha MVP-2 Release",
-      "url": "https://lowrisc.org/news/cosmic-cheri-mocha-mvp-2-release/",
-      "source": "lowRISC Newsroom",
-      "sourceType": "web-page",
-      "sourceTier": "official",
-      "publishedAt": "2026-07-02T08:53:33.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 5,
-      "tags": [
-        "lowRISC",
-        "OpenTitan",
-        "CHERI"
-      ],
-      "suggestedAudience": [
-        "security"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "llvm/circt release: firtool-1.155.0",
-      "url": "https://github.com/llvm/circt/releases/tag/firtool-1.155.0",
-      "source": "LLVM / CIRCT (GitHub)",
-      "sourceType": "github-release",
-      "sourceTier": "trusted",
-      "publishedAt": "2026-08-11T00:52:57.000Z",
-      "summary": "## What's Changed * [HW] Add aggregate constant support to bitcast fold by @fzi-haxel in https://github.com/llvm/circt/pull/10854 * [LLHD][UnrollLoops] Support more loop shapes by @AlviseDeFaveri in https://github.com/ll...",
-      "author": "seldridge",
-      "relevanceScore": 4,
-      "tags": [
-        "CIRCT",
-        "MLIR",
-        "Hardware Compiler",
-        "EDA"
-      ],
-      "suggestedAudience": [
-        "ai-accelerators",
-        "eda-tools"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "YosysHQ/yosys release: Yosys 0.68",
-      "url": "https://github.com/YosysHQ/yosys/releases/tag/v0.68",
-      "source": "YosysHQ / Yosys (GitHub)",
-      "sourceType": "github-release",
-      "sourceTier": "trusted",
-      "publishedAt": "2026-08-05T06:08:26.000Z",
-      "summary": "Yosys 0.67 .. Yosys 0.68 -------------------------- * New commands and options - Added \"symfpu\" and \"symfpu_convert\" passes. - Removed \"-fast\" option from \"abc\" pass. - Removed \"flowmap\" pass and \"-flowmap\" from \"synth\"...",
-      "author": "mmicko",
-      "relevanceScore": 4,
-      "tags": [
-        "Yosys",
-        "EDA",
-        "Synthesis"
-      ],
-      "suggestedAudience": [
-        "eda-tools"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "llvm/circt release: firtool-1.154.0",
-      "url": "https://github.com/llvm/circt/releases/tag/firtool-1.154.0",
-      "source": "LLVM / CIRCT (GitHub)",
-      "sourceType": "github-release",
-      "sourceTier": "trusted",
-      "publishedAt": "2026-07-27T18:39:17.000Z",
-      "summary": "## What's Changed * [Arcilator] Support sim.proc.print with stream by @nanjo712 in https://github.com/llvm/circt/pull/10778 * [ci] Bump manylinux version for Linux wheels by @seldridge in https://github.com/llvm/circt/pu...",
-      "author": "seldridge",
-      "relevanceScore": 4,
-      "tags": [
-        "CIRCT",
-        "MLIR",
-        "Hardware Compiler",
-        "EDA"
-      ],
-      "suggestedAudience": [
-        "ai-accelerators",
-        "eda-tools"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "Antmicro joins the OpenROAD Initiative to expedite open source silicon design with range of open tooling and engineering services",
-      "url": "https://antmicro.com/blog/2026/07/antmicro-joins-the-openroad-initiative",
-      "source": "Antmicro Blog",
-      "sourceType": "rss",
-      "sourceTier": "trusted",
-      "publishedAt": "2026-07-27T00:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 4,
-      "tags": [
-        "Antmicro",
-        "Open Hardware",
-        "OpenROAD"
-      ],
-      "suggestedAudience": [
-        "eda-tools"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "YosysHQ/yosys release: Yosys 0.67",
-      "url": "https://github.com/YosysHQ/yosys/releases/tag/v0.67",
-      "source": "YosysHQ / Yosys (GitHub)",
-      "sourceType": "github-release",
-      "sourceTier": "trusted",
-      "publishedAt": "2026-07-09T09:12:38.000Z",
-      "summary": "Yosys 0.66 .. Yosys 0.67 -------------------------- * Various - Project is now requiring CMake 3.28 or later as build system. - At least Clang-16 or GCC-13 are required, but we recommend using later versions. - Microsoft...",
-      "author": "mmicko",
-      "relevanceScore": 4,
-      "tags": [
-        "Yosys",
-        "EDA",
-        "Synthesis"
-      ],
-      "suggestedAudience": [
-        "eda-tools"
-      ],
-      "reviewStatus": "candidate",
-      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
-    },
-    {
-      "title": "The Benchmark Behind the Next Wave of Ultra-Low-Power AI",
-      "url": "https://mlcommons.org/2026/07/mlperf-tiny-v1-4-results/",
-      "source": "MLCommons",
-      "sourceType": "rss",
-      "sourceTier": "trusted",
-      "publishedAt": "2026-07-07T14:39:00.000Z",
-      "summary": "MLPerf Tiny: Benchmarking AI at the Edge The post The Benchmark Behind the Next Wave of Ultra-Low-Power AI appeared first on MLCommons .",
+      "publishedAt": "2026-11-20T15:00:00.000Z",
+      "summary": "MLPerf Endpoints v1.0 measures AI systems the way customers actually use them: through live API endpoints under production-like load. This post explains why a full Pareto frontier beats a single peak score, what is in th...",
       "author": "MLCommons",
       "relevanceScore": 4,
       "tags": [
@@ -634,41 +507,255 @@
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "Implementing extended technology mapping in OpenROAD with mockturtle integration",
-      "url": "https://antmicro.com/blog/2026/06/multi-output-techmapping-in-openroad",
+      "title": "MLPerf Training v6.1: Bigger Clusters, Broader Hardware, and the Rise of Software-Driven Gains",
+      "url": "https://mlcommons.org/2026/11/mlperf-training-v6-1-insights/",
+      "source": "MLCommons",
+      "sourceType": "rss",
+      "sourceTier": "trusted",
+      "publishedAt": "2026-11-17T21:07:57.000Z",
+      "summary": "MLPerf® Training v6.1 highlights a rapid expansion in AI training infrastructure, featuring record-setting clusters up to 10,240 GPUs and 8,192 TPUs alongside new agentic RL and generative recommendation benchmarks. With...",
+      "author": "lori@mlcommons.org",
+      "relevanceScore": 4,
+      "tags": [
+        "MLCommons",
+        "Benchmarking",
+        "AI",
+        "MLPerf"
+      ],
+      "suggestedAudience": [
+        "ai-accelerators"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "llvm/circt release: firtool-1.164.0",
+      "url": "https://github.com/llvm/circt/releases/tag/firtool-1.164.0",
+      "source": "LLVM / CIRCT (GitHub)",
+      "sourceType": "github-release",
+      "sourceTier": "trusted",
+      "publishedAt": "2026-11-16T20:51:11.000Z",
+      "summary": "## What's Changed * [LLHD] Add assign_net op by @TaoBi22 in https://github.com/llvm/circt/pull/11416 * [LLHD] Add net op by @TaoBi22 in https://github.com/llvm/circt/pull/11417 * [LLHD] Add ProbeNetOp by @TaoBi22 in http...",
+      "author": "dtzSiFive",
+      "relevanceScore": 4,
+      "tags": [
+        "CIRCT",
+        "MLIR",
+        "Hardware Compiler",
+        "EDA"
+      ],
+      "suggestedAudience": [
+        "ai-accelerators",
+        "eda-tools"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "MLCommons Releases MLPerf Training v6.1 Results, Spotlighting Recent Advances in AI Training",
+      "url": "https://mlcommons.org/2026/11/mlperf-training-v6-1-results/",
+      "source": "MLCommons",
+      "sourceType": "rss",
+      "sourceTier": "trusted",
+      "publishedAt": "2026-11-16T15:45:00.000Z",
+      "summary": "New benchmarks focus on recommender systems and post-training for agentic systems; participation sets records and opens up new head-to-head comparisons The post MLCommons Releases MLPerf Training v6.1 Results, Spotlighti...",
+      "author": "MLCommons",
+      "relevanceScore": 4,
+      "tags": [
+        "MLCommons",
+        "Benchmarking",
+        "AI",
+        "MLPerf"
+      ],
+      "suggestedAudience": [
+        "ai-accelerators"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "YosysHQ/yosys release: Yosys 0.71",
+      "url": "https://github.com/YosysHQ/yosys/releases/tag/v0.71",
+      "source": "YosysHQ / Yosys (GitHub)",
+      "sourceType": "github-release",
+      "sourceTier": "trusted",
+      "publishedAt": "2026-11-12T07:41:57.000Z",
+      "summary": "Yosys 0.70 .. Yosys 0.71 -------------------------- * Commands and options - Added \"-readable\" and \"-small\" to \"dump\" and \"write_rtlil\" passes for convenience with the new string implementation. - Added \"shuffle\" pass to...",
+      "author": "mmicko",
+      "relevanceScore": 4,
+      "tags": [
+        "Yosys",
+        "EDA",
+        "Synthesis"
+      ],
+      "suggestedAudience": [
+        "eda-tools"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "llvm/circt release: firtool-1.163.0",
+      "url": "https://github.com/llvm/circt/releases/tag/firtool-1.163.0",
+      "source": "LLVM / CIRCT (GitHub)",
+      "sourceType": "github-release",
+      "sourceTier": "trusted",
+      "publishedAt": "2026-11-05T14:47:34.000Z",
+      "summary": "## What's Changed * [OM] Allow evaluator to skip ModuleOp verification by @uenoku in https://github.com/llvm/circt/pull/11037 * [Comb] Simplify zero- and single-input truth tables in comb-simplify-tt by @benlimpa in http...",
+      "author": "dtzSiFive",
+      "relevanceScore": 4,
+      "tags": [
+        "CIRCT",
+        "MLIR",
+        "Hardware Compiler",
+        "EDA"
+      ],
+      "suggestedAudience": [
+        "ai-accelerators",
+        "eda-tools"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "Improving constrained randomization in Verilator with near-uniform result distribution",
+      "url": "https://antmicro.com/blog/2026/11/constrained-random-in-verilator-with-near-uniform-result-distribution",
       "source": "Antmicro Blog",
       "sourceType": "rss",
       "sourceTier": "trusted",
-      "publishedAt": "2026-06-30T00:00:00.000Z",
+      "publishedAt": "2026-11-02T00:00:00.000Z",
       "summary": "",
       "author": "",
       "relevanceScore": 4,
       "tags": [
         "Antmicro",
         "Open Hardware",
-        "OpenROAD"
+        "Verilator"
       ],
       "suggestedAudience": [
-        "eda-tools",
+        "eda-tools"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "Accelerating SoC design with automated interconnect generation using Omnibus",
+      "url": "https://antmicro.com/blog/2026/11/automated-interconnect-generation-with-omnibus",
+      "source": "Antmicro Blog",
+      "sourceType": "rss",
+      "sourceTier": "trusted",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "summary": "",
+      "author": "",
+      "relevanceScore": 3,
+      "tags": [
+        "Antmicro",
+        "Open Hardware",
+        "SoC/IP"
+      ],
+      "suggestedAudience": [
         "soc-ip"
       ],
       "reviewStatus": "candidate",
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "MLPerf Endpoints v0.7: A Foundation Release",
-      "url": "https://mlcommons.org/2026/07/mlperf-endpoints-v0-7-release/",
-      "source": "MLCommons",
+      "title": "Improvements to Renode's External Control API - new hardware interfaces, modified protocol, and Renode-to-Renode simulation",
+      "url": "https://antmicro.com/blog/2026/11/improvements-to-renode-external-control-api",
+      "source": "Antmicro Blog",
       "sourceType": "rss",
       "sourceTier": "trusted",
-      "publishedAt": "2026-07-28T14:50:00.000Z",
-      "summary": "From demonstration at GTC to foundation release: new results, automated submission pipelines, and a roadmap to v1.0 with rolling submissions later this year. The post MLPerf Endpoints v0.7: A Foundation Release appeared...",
-      "author": "MLCommons",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "summary": "",
+      "author": "",
       "relevanceScore": 3,
       "tags": [
-        "MLCommons",
-        "Benchmarking",
-        "MLPerf"
+        "Antmicro",
+        "Open Hardware",
+        "EDA"
+      ],
+      "suggestedAudience": [
+        "eda-tools"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "The Infrastructure Challenges of AI Data Centers and How AI Could Help Manage Them",
+      "url": "https://www.opencompute.org/news/the-infrastructure-challenges-of-ai-data-centers-and-how-ai-could-help-manage-them/",
+      "source": "Open Compute Project News",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-11-05T13:42:31.000Z",
+      "summary": "The Infrastructure Challenges of AI Data Centers and How AI Could Help Manage Them The same workloads pushing racks toward a megawatt and grids toward their breaking point are also driving a wave of emerging tools to coo...",
+      "author": "OCP Editorial",
+      "relevanceScore": 3,
+      "tags": [
+        "OCP",
+        "Open Compute Project",
+        "AI"
+      ],
+      "suggestedAudience": [
+        "ai-accelerators"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "2026 OCP Global Summit By the Numbers",
+      "url": "https://www.opencompute.org/news/2026-ocp-global-summit-by-the-numbers/",
+      "source": "Open Compute Project News",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-10-20T18:38:49.000Z",
+      "summary": "2026 OCP Global Summit: Record Growth, Open Innovation and the Future of AI Infrastructure The 2026 OCP Global Summit brought 15,000 attendees to San Jose, California, October 12–15 — a 38% increase over the 10,835 who a...",
+      "author": "OCP Editorial",
+      "relevanceScore": 3,
+      "tags": [
+        "OCP",
+        "Open Compute Project",
+        "AI"
+      ],
+      "suggestedAudience": [
+        "ai-accelerators"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "Registration is open for OCX 2027",
+      "url": "https://newsroom.eclipse.org/news/announcements/registration-open-ocx-2027",
+      "source": "OpenHW / Eclipse announcements",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-10-19T15:37:32.000Z",
+      "summary": "Registration is open for OCX 2027 Natalia Loungou Mon, 2026-10-19 11:37 Registration for&nbsp; Open Community Experience (OCX) 2027 is now open. OCX is the Eclipse Foundation's flagship annual open source developer confe...",
+      "author": "Natalia Loungou",
+      "relevanceScore": 3,
+      "tags": [
+        "OpenHW",
+        "Eclipse Foundation"
+      ],
+      "suggestedAudience": [
+        "openhw-riscv",
+        "soc-ip"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "How to Get Involved with the Open Compute Project",
+      "url": "https://www.opencompute.org/news/how-to-get-involved-with-the-open-compute-project-2/",
+      "source": "Open Compute Project News",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-11-24T20:39:39.000Z",
+      "summary": "Getting involved with the Open Compute Project (OCP) is easier than you might think, and you don't need to be a member to get started. OCP brings together engineers, operators, and suppliers to share open designs and bes...",
+      "author": "OCP Editorial",
+      "relevanceScore": 2,
+      "tags": [
+        "OCP",
+        "Open Compute Project"
       ],
       "suggestedAudience": [
         "general"
@@ -677,22 +764,122 @@
       "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
     },
     {
-      "title": "\"Topwrap 0.7.0: improved YAML syntax with initial clock and reset support, extended SystemVerilog parsing, and more\"",
-      "url": "https://antmicro.com/blog/2026/07/topwrap-0-7-0-release",
-      "source": "Antmicro Blog",
+      "title": "Voting Is Open: 2026 OCP Project Lead Elections",
+      "url": "https://www.opencompute.org/news/voting-is-open-ocp-project-lead-elections/",
+      "source": "Open Compute Project News",
       "sourceType": "rss",
-      "sourceTier": "trusted",
-      "publishedAt": "2026-07-07T00:00:00.000Z",
-      "summary": "",
-      "author": "",
-      "relevanceScore": 3,
+      "sourceTier": "official",
+      "publishedAt": "2026-11-21T01:47:33.000Z",
+      "summary": "Voting Is Open: 2026 OCP Project Lead Elections Two weeks ago we asked the OCP Community to step up and lead, and you did. More than 40 candidates put their names forward to serve as Project Leads for OCP's top-level Pro...",
+      "author": "michael.schill@opencompute.org",
+      "relevanceScore": 2,
       "tags": [
-        "Antmicro",
-        "Open Hardware",
-        "Verification"
+        "OCP",
+        "Open Compute Project"
       ],
       "suggestedAudience": [
-        "verification",
+        "general"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "Building a Rust-Native, Cross-Language Foundation for Agentic ML Compilers",
+      "url": "/2026/11/16/rust-native-cross-language-ml-compiler-foundation",
+      "source": "Apache TVM Blog",
+      "sourceType": "rss",
+      "sourceTier": "trusted",
+      "publishedAt": "2026-11-16T00:00:00.000Z",
+      "summary": "The same analysis in Python, C++, and Rust",
+      "author": "Apache TVM Community",
+      "relevanceScore": 2,
+      "tags": [
+        "Apache TVM",
+        "AI Compiler",
+        "AI"
+      ],
+      "suggestedAudience": [
+        "ai-accelerators"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "Call for Nominations: OCP top-level Project Lead Elections",
+      "url": "https://www.opencompute.org/news/call-for-nominations-ocp-top-level-project-leads/",
+      "source": "Open Compute Project News",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-11-04T16:42:06.000Z",
+      "summary": "Call for Nominations: OCP top-level Project Lead Elections The Open Compute Project (OCP) Foundation is opening nominations for Project Leads across all 12 top-level OCP Projects. If you have helped shape an OCP Project...",
+      "author": "michael.schill@opencompute.org",
+      "relevanceScore": 2,
+      "tags": [
+        "OCP",
+        "Open Compute Project"
+      ],
+      "suggestedAudience": [
+        "general"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "Crafting a Winning OCP Summit Breakout Submission: A Guide to Collaboration, Innovation, and Community Impact",
+      "url": "https://www.opencompute.org/news/crafting-a-winning-ocp-summit-breakout-submission-a-guide-to-collaboration-innovation-and-community-impact-2/",
+      "source": "Open Compute Project News",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-11-02T14:29:32.000Z",
+      "summary": "The Open Compute Project (OCP) Summits are more than just an event—they are a hub for innovation, collaboration, and the collective advancement of open infrastructure. Submitting a breakout session proposal offers a uniq...",
+      "author": "OCP Editorial",
+      "relevanceScore": 2,
+      "tags": [
+        "OCP",
+        "Open Compute Project"
+      ],
+      "suggestedAudience": [
+        "general"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "El Correo Libre Issue 101",
+      "url": "https://main--fossi-foundation.netlify.app/blog/2026-10-27-ecl101",
+      "source": "FOSSi Foundation",
+      "sourceType": "rss",
+      "sourceTier": "official",
+      "publishedAt": "2026-10-27T00:00:00.000Z",
+      "summary": "El Correo Libre Newsletter, Issue 101",
+      "author": "",
+      "relevanceScore": 2,
+      "tags": [
+        "FOSSi",
+        "Open Silicon"
+      ],
+      "suggestedAudience": [
+        "general"
+      ],
+      "reviewStatus": "candidate",
+      "reviewAction": "Review and copy selected facts into src/data/curated-news.json"
+    },
+    {
+      "title": "openhwgroup/cv-hpdcache release: v6.1.0",
+      "url": "https://github.com/openhwfoundation/cv-hpdcache/releases/tag/v6.1.0",
+      "source": "OpenHW / cv-hpdcache (GitHub)",
+      "sourceType": "github-release",
+      "sourceTier": "official",
+      "publishedAt": "2026-10-16T16:26:22.000Z",
+      "summary": "## What's Changed * ctrl: improve the controller to recover from uncorrected but detected errors in WT-only configs by @cfuguet in https://github.com/openhwfoundation/cv-hpdcache/pull/131 * CONTRIBUTING: add a CONTRIBUTI...",
+      "author": "cfuguet",
+      "relevanceScore": 2,
+      "tags": [
+        "OpenHW",
+        "IP"
+      ],
+      "suggestedAudience": [
+        "openhw-riscv",
         "soc-ip"
       ],
       "reviewStatus": "candidate",
