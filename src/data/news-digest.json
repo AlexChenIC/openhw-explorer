@@ -1,8 +1,8 @@
 {
-  "weekOf": "2026-11-30",
-  "generatedAt": "2026-11-30T07:35:59.187Z",
+  "weekOf": "2026-12-01",
+  "generatedAt": "2026-12-01T08:56:12.543Z",
   "stats": {
-    "totalRelevant": 178,
+    "totalRelevant": 179,
     "totalSources": 63,
     "topTags": [
       {
@@ -19,7 +19,7 @@
       },
       {
         "tag": "Security",
-        "count": 46
+        "count": 47
       },
       {
         "tag": "Verification",
@@ -35,7 +35,7 @@
         "zh": "项目发布"
       },
       "icon": "rocket",
-      "count": 52,
+      "count": 53,
       "items": [
         {
           "title": "Caliptra runtime/FMC 1.3.0 adds MLDSA post-quantum support",
@@ -1111,6 +1111,28 @@
       "highlightRank": 12,
       "titleZh": "Tenstorrent tt-metal v0.75.0 推进 Quasar、Blackhole、TT-NN 与模型流程",
       "summaryZh": "Tenstorrent 发布 tt-metal v0.75.0，这是其开放 AI accelerator stack 的最新正式版；更新覆盖 Quasar 与 Blackhole 的 LLK、Metalium、TT-NN 改动，SFPU accuracy 与 tiny-tile 支持、trace/fabric 改进、fused MoE 与 SDPA 修复，以及 Llama、Qwen、Kimi、Gemma、DeepSeek 等 workload 的 model bring-up。"
+    },
+    {
+      "title": "Caliptra ROM 1.2.1 hardens boot images and requires firmware 1.3.2",
+      "url": "https://github.com/chipsalliance/caliptra-sw/releases/tag/rom-1.2.1",
+      "source": "CHIPS Alliance / Caliptra SW (GitHub)",
+      "publishedAt": "2026-11-30",
+      "addedAt": "2026-12-01T08:56:12.392585+00:00",
+      "summary": "Caliptra’s stable 1.x release adds FMC and runtime image bounds checks, authenticates manifest fields from a protected in-memory snapshot, and rejects segments beyond the declared bundle size. It also requires contiguous images and entry points at their load addresses. ROM 1.2.1 requires firmware 1.3.2 or newer; the paired firmware sets FMC and runtime entry points to offset zero.",
+      "author": "",
+      "relevanceScore": 5,
+      "tags": [
+        "Caliptra",
+        "Security",
+        "Firmware",
+        "Root of Trust"
+      ],
+      "language": "en",
+      "sourceTier": "official",
+      "reviewStatus": "curated",
+      "curated": true,
+      "titleZh": "Caliptra ROM 1.2.1 加固启动镜像校验，要求配套固件 1.3.2",
+      "summaryZh": "Caliptra 的稳定版 1.x 更新加强 FMC 与运行时镜像边界检查，使用受保护的内存快照认证清单字段，并拒绝超出声明包大小的镜像段。同时要求镜像连续存放、入口地址等于加载地址。ROM 1.2.1 必须配套固件 1.3.2 或更新版本；配套固件将 FMC 和运行时入口设在二进制文件的零偏移处。"
     },
     {
       "title": "OCP opens project-lead voting across ten contested projects",

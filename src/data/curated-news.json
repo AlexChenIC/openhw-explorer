@@ -3,6 +3,30 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "Caliptra ROM 1.2.1 hardens boot images and requires firmware 1.3.2",
+      "titleZh": "Caliptra ROM 1.2.1 加固启动镜像校验，要求配套固件 1.3.2",
+      "url": "https://github.com/chipsalliance/caliptra-sw/releases/tag/rom-1.2.1",
+      "source": "CHIPS Alliance / Caliptra SW (GitHub)",
+      "publishedAt": "2026-11-30",
+      "summary": "Caliptra’s stable 1.x release adds FMC and runtime image bounds checks, authenticates manifest fields from a protected in-memory snapshot, and rejects segments beyond the declared bundle size. It also requires contiguous images and entry points at their load addresses. ROM 1.2.1 requires firmware 1.3.2 or newer; the paired firmware sets FMC and runtime entry points to offset zero.",
+      "summaryZh": "Caliptra 的稳定版 1.x 更新加强 FMC 与运行时镜像边界检查，使用受保护的内存快照认证清单字段，并拒绝超出声明包大小的镜像段。同时要求镜像连续存放、入口地址等于加载地址。ROM 1.2.1 必须配套固件 1.3.2 或更新版本；配套固件将 FMC 和运行时入口设在二进制文件的零偏移处。",
+      "tags": [
+        "Caliptra",
+        "Security",
+        "Firmware",
+        "Root of Trust"
+      ],
+      "sourceTier": "official",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-01T08:56:12.392585+00:00",
+      "dateEvidence": {
+        "url": "https://github.com/chipsalliance/caliptra-sw/releases/tag/rom-1.2.1",
+        "locator": "Original GitHub published_at=2026-11-30T17:27:12Z; draft=false/prerelease=false. Complete release notes read, including explicit ROM/FW compatibility requirement. No vulnerability exploitation or silicon-result claim.",
+        "checkedAt": "2026-12-01"
+      }
+    },
+    {
       "title": "OCP opens project-lead voting across ten contested projects",
       "titleZh": "OCP 开放十个竞选项目的负责人投票",
       "url": "https://www.opencompute.org/news/voting-is-open-ocp-project-lead-elections/",
