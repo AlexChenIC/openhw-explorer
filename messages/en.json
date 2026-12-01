@@ -234,8 +234,7 @@
     },
     "metrics": {
       "stars": "stars",
-      "forks": "forks",
-      "repositoryLanguage": "repository language (GitHub)"
+      "forks": "forks"
     },
     "quickStart": {
       "title": "Start here",

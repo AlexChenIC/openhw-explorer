@@ -87,7 +87,6 @@ export default async function ProjectPage({ params }: Props) {
     name: project.name,
     description: project.description,
     codeRepository: project.github || undefined,
-    programmingLanguage: project.language || undefined,
     url: `${SITE_URL}/${locale}/projects/${project.id}`,
     publisher: {
       "@type": "Organization",

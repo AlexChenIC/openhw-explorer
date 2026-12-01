@@ -234,8 +234,7 @@
     },
     "metrics": {
       "stars": "星标",
-      "forks": "分叉",
-      "repositoryLanguage": "仓库主要语言（GitHub）"
+      "forks": "分叉"
     },
     "quickStart": {
       "title": "建议起步",
