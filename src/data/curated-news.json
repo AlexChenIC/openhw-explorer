@@ -3,6 +3,30 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "Renode automotive demo links NPU inference with CARLA co-simulation",
+      "titleZh": "Renode 汽车演示连接 NPU 推理与 CARLA 协同仿真",
+      "url": "https://antmicro.com/blog/2026/12/development-flow-for-automotive-ml-apps-with-renode-and-project-solas",
+      "source": "Antmicro",
+      "publishedAt": "2026-12-02",
+      "summary": "Antmicro documents an open automotive ML demonstrator combining Renode, Toyota’s RAMN testbed and CARLA. A Zephyr application on an emulated Alif Ensemble E8 runs harsh-braking detection on the Ethos-U55 NPU, reads simulated ADXL372 acceleration data and sends CAN warnings to RAMN. The public demo repository includes setup instructions, providing a concrete workflow for multi-node firmware and environment co-simulation.",
+      "summaryZh": "Antmicro 介绍了结合 Renode、丰田 RAMN 测试平台与 CARLA 的开源汽车机器学习演示。运行于仿真 Alif Ensemble E8 的 Zephyr 应用使用 Ethos-U55 NPU 检测急刹车，读取模拟 ADXL372 加速度数据，并通过 CAN 向 RAMN 发送警告。公开演示仓库提供搭建说明，为多节点固件与环境协同仿真提供具体实践。",
+      "tags": [
+        "Renode",
+        "Simulation",
+        "Verification",
+        "AI"
+      ],
+      "sourceTier": "trusted",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-03T07:56:43.105045+00:00",
+      "dateEvidence": {
+        "url": "https://antmicro.com/blog/2026/12/development-flow-for-automotive-ml-apps-with-renode-and-project-solas",
+        "locator": "Original article datePublished=2026-12-02; full article and linked public demonstration README read. Simulation demonstration, no road-safety qualification or measured speedup claim.",
+        "checkedAt": "2026-12-03"
+      }
+    },
+    {
       "title": "Caliptra ROM 1.2.1 hardens boot images and requires firmware 1.3.2",
       "titleZh": "Caliptra ROM 1.2.1 加固启动镜像校验，要求配套固件 1.3.2",
       "url": "https://github.com/chipsalliance/caliptra-sw/releases/tag/rom-1.2.1",
