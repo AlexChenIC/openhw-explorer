@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-04",
+  "reviewedOn": "2026-12-05",
   "digestUpdatedAt": "2026-12-03T07:56:43.250Z",
   "pick": {
     "url": "https://github.com/pulp-platform/mempool/releases/tag/v0.7.0",
