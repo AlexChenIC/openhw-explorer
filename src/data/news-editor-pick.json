@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-06",
+  "reviewedOn": "2026-12-07",
   "digestUpdatedAt": "2026-12-03T07:56:43.250Z",
   "pick": {
-    "url": "https://github.com/pulp-platform/mempool/releases/tag/v0.7.0",
-    "selectedOn": "2026-11-30",
-    "expiresOn": "2026-12-07",
+    "url": "https://github.com/chipsalliance/caliptra-sw/releases/tag/rom-1.2.1",
+    "selectedOn": "2026-12-07",
+    "expiresOn": "2026-12-14",
     "reason": {
-      "en": "DRAMsys 5.0 co-simulation, L2 atomics and FENCE support give RISC-V manycore developers concrete additions for memory-system simulation and software integration.",
-      "zh": "DRAMsys 5.0 协同仿真、L2 原子操作及 FENCE 支持，为 RISC-V 众核开发者提供具体的存储系统仿真与软件集成能力。"
+      "en": "Boot-image bounds checks and protected manifest authentication strengthen an open root of trust; the required firmware 1.3.2 pairing gives integrators an actionable compatibility check.",
+      "zh": "启动镜像边界检查与受保护的清单认证强化开源信任根；必须配套固件 1.3.2 的要求，为集成者提供明确的兼容性检查依据。"
     }
   }
 }
