@@ -72,6 +72,8 @@ describe("no dead filter options", () => {
 
     expect(documentationProjectIds).toContain("core-v-xif");
     expect(documentationProjectIds).toContain("obi");
+    expect(projects.find((project) => project.id === "obi")?.category).toEqual(["docs", "ip"]);
+    expect(filterProjects({ category: "ip" }).some((project) => project.id === "obi")).toBe(true);
   });
 
   it("every architecture/focus option matches its applicable project category", () => {

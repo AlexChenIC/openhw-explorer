@@ -39,14 +39,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const project = canonicalProject && localizeProject(canonicalProject, locale);
   if (!project) return { title: "Not Found" };
 
-  const title = `${project.name} - OpenHW Explorer`;
+  const title = project.name;
   const description = project.description;
 
   return {
     title,
     description,
     openGraph: {
-      title,
+      title: `${title} | OpenHW Explorer`,
       description,
       type: "article",
       url: `${SITE_URL}/${locale}/projects/${id}`,

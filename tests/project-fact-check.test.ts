@@ -36,6 +36,11 @@ describe("September 2026 project fact-check regressions", () => {
   it("does not advertise extensible FPU formats or partial verification as universal support", () => {
     expect(getProject("cvfpu").description).toContain("binary128 is not a built-in selectable format");
     expect(getProject("cvfpu").keyFacts?.join(" ")).toContain("FP16ALT");
+    for (const locale of ["en", "zh"] as const) {
+      const facts = localizeProject(getProject("cvfpu"), locale).keyFacts?.join(" ");
+      for (const term of ["TH32", "THMULTI", "FlexFloat", "CVFPU-UVM"]) expect(facts).toContain(term);
+      expect(facts).not.toContain("PULP DivSqrt");
+    }
     const limitations = getProject("cvfpu-uvm").keyFacts?.join(" ");
     expect(limitations).toContain("no vector FP testing");
     expect(limitations).toContain("RMM/ROD/DYN");

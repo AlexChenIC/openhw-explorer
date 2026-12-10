@@ -18,6 +18,7 @@ CVA6 是可配置的六级顺序执行 CORE-V 处理器家族，覆盖 32 位与
 - Configuration boundary: ISA extensions, S/U privilege modes, MMU, TLBs, and page-table walking are configuration-dependent, not universal family features
 - Embedded examples: CV32A60X and CV32A65X disable the MMU, S/U modes, and A extension; select an appropriate application configuration for Linux
 - Readiness: CV32A60X v5.3 has achieved OpenHW TRL-5; readiness must be checked per configuration rather than assumed for the whole family
+- Dependency setup: after a fresh clone or a pull, run ./cook.py git-dependencies to initialize or update submodules and apply the patches expected by CVA6. Consult the guide before changing a submodule with local edits.
 - Ecosystem: user manual, verification environment, FPGA APU, tutorials, CV-X-IF support, and a performance model for microarchitecture studies
 
 ## 中文核心事实
@@ -26,17 +27,19 @@ CVA6 是可配置的六级顺序执行 CORE-V 处理器家族，覆盖 32 位与
 - 配置边界：指令集扩展、S/U 特权级、MMU、TLB 和页表遍历能力均取决于配置，并非整个家族统一具备
 - 嵌入式实例：CV32A60X、CV32A65X 均关闭 MMU、S/U 模式和 A 扩展；运行 Linux 需要选择相应的应用级配置
 - 成熟度：CV32A60X v5.3 已达到 OpenHW TRL-5，其他配置需要分别确认成熟度，不能以家族整体代替
+- 依赖准备：首次克隆或拉取更新后，运行 ./cook.py git-dependencies 初始化或更新子模块，并应用 CVA6 所需的补丁。如果子模块有本地修改，先阅读依赖指南。
 - 配套资源：用户手册、验证环境、FPGA APU、教程、CV-X-IF 支持及微架构性能模型
 
 ## Further resources
 
 - [CVA6 User Manual](https://docs.openhwgroup.org/projects/cva6-user-manual/) — official documentation on ReadTheDocs
+- [CVA6 submodule and patch guide](https://github.com/openhwfoundation/cva6/blob/1649f3e5f98c6059dbaf1b924e25b5297a9a66e6/tutorials/developer/submodule_patches.md) — dependency setup and handling local changes
 - [CORE-V family roadmap & release table](https://github.com/openhwgroup/core-v-cores) — family configurations, TRL status, marchid assignments
 - [CVA6 ecosystem resources (RESOURCES.md)](https://github.com/openhwgroup/cva6/blob/master/RESOURCES.md) — building blocks, designs, and partners gathered by the project
 - [CVA6 Kanban board](https://github.com/orgs/openhwgroup/projects/3/views/7) — planned improvements tracked by the project
 - [CVA6 SDK](https://github.com/openhwgroup/cva6-sdk) — build a bootable Linux image (toolchain, OpenSBI, U-Boot, kernel)
 - [CVA6 dashboard (Thales CI)](https://riscv-ci.pages.thales-invia.fr/dashboard/dashboard_cva6.html) — continuous-integration status linked from the README badge
-- [CVA6 Tier CI Dashboard](https://openhwgroup.github.io/cva6/) — latest status, coverage matrix, trends, and run history for the reference, Tier 1, and Tier 2 GitHub Actions workflows
+- [CVA6 Tier CI Dashboard](https://openhwfoundation.github.io/cva6/) — latest status, coverage matrix, trends, and run history for the reference, Tier 1, and Tier 2 GitHub Actions workflows
 - [Founding publication (Zaruba & Benini, IEEE TVLSI 2019)](https://doi.org/10.1109/TVLSI.2019.2926114) — the citation recommended by the repository
 
 ## 项目概述
@@ -57,5 +60,5 @@ CVA6 源于 Ariane，现为 OpenHW 的可配置处理器家族。README 的单�
 - https://github.com/openhwgroup/cva6
 - https://github.com/openhwgroup/core-v-cores
 - https://docs.openhwgroup.org/projects/cva6-user-manual/
-- https://openhwgroup.github.io/cva6/
+- https://openhwfoundation.github.io/cva6/
 - https://github.com/openhwgroup/.github/blob/main/profile/README.md

@@ -2,6 +2,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { NextIntlClientProvider } from "next-intl";
 import { describe, expect, it } from "vitest";
 import { NewsContent } from "@/components/NewsContent";
+import digest from "@/data/news-digest.json";
+import { selectNewsBrief } from "@/lib/news-brief";
 import record from "@/data/news-editor-pick.json";
 import en from "../messages/en.json";
 import zh from "../messages/zh.json";
@@ -28,7 +30,9 @@ describe("safe static recommendation rendering", () => {
       expect(html).toContain(locale === "zh" ? "完整摘要" : "Full summary");
       expect(brief).toContain(messages.news.openhwSignal);
       expect(brief).toContain(messages.news.toolchainSignal);
-      expect(brief).toContain("https://www.ee.cityu.edu.hk/news/2026/10-22-2026");
+      const { openhw } = selectNewsBrief(digest.items, null, digest.weekOf);
+      expect(openhw).toBeDefined();
+      expect(brief).toContain(`href="${openhw!.url}"`);
     });
   }
 });

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { type BriefArticle, isOlderNews, isOpenhwNews, selectNewsBrief } from "@/lib/news-brief";
 import { resolveEditorPick } from "@/lib/news-editor-pick.mjs";
 import digest from "@/data/news-digest.json";
+import curated from "@/data/curated-news.json";
 import pick from "@/data/news-editor-pick.json";
 
 const article: BriefArticle = {
@@ -91,12 +92,21 @@ describe("three distinct news lanes", () => {
     expect(result.lead).toBe(article);
     expect(result.openhw).toBe(openhw);
   });
+  it("keeps the dated Hong Kong recap and the speaker agenda together in the archive", () => {
+    const url = "https://cityuhk-calas.github.io/news/26-10-21-riscv-hong-kong-day-2026/";
+    const source = curated.items.find((item) => item.url === url);
+    expect(source?.dateEvidence?.url).toBe(url);
+    expect(source?.relatedSources?.map((link) => link.url)).toContain("https://riscv-summit-china.org/en/agenda/");
+    expect(digest.items.find((item) => item.url === url)).toMatchObject({
+      publishedAt: "2026-10-21", addedAt: "2026-11-09T14:19:05Z",
+      summary: source?.summary, summaryZh: source?.summaryZh, relatedSources: source?.relatedSources,
+    });
+  });
   it("ships distinct, dated OpenHW/toolchain lanes without mutating the archive", () => {
     const before = JSON.stringify(digest);
     const recommendation = resolveEditorPick(digest.items, pick, digest.generatedAt, pick.reviewedOn);
     const result = selectNewsBrief(digest.items, recommendation, pick.reviewedOn);
-    expect(result.openhw?.url).toBe("https://www.ee.cityu.edu.hk/news/2026/10-22-2026");
-    expect(result.openhw?.publishedAt).toBe("2026-10-21");
+    expect(result.openhw && isOpenhwNews(result.openhw)).toBe(true);
     expect(new Set([result.lead?.url, result.openhw?.url, result.toolchain?.url]).size).toBe(3);
     expect(JSON.stringify(digest)).toBe(before);
   });

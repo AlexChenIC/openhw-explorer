@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generatedAt": "2026-09-12T11:50:12.100Z",
+    "generatedAt": "2026-12-10T19:03:36.662Z",
     "source": "docs/repos/*/profile.md",
     "totalProjects": 40,
     "reviewedCount": 40,
@@ -17,6 +17,7 @@
         "Configuration boundary: ISA extensions, S/U privilege modes, MMU, TLBs, and page-table walking are configuration-dependent, not universal family features",
         "Embedded examples: CV32A60X and CV32A65X disable the MMU, S/U modes, and A extension; select an appropriate application configuration for Linux",
         "Readiness: CV32A60X v5.3 has achieved OpenHW TRL-5; readiness must be checked per configuration rather than assumed for the whole family",
+        "Dependency setup: after a fresh clone or a pull, run ./cook.py git-dependencies to initialize or update submodules and apply the patches expected by CVA6. Consult the guide before changing a submodule with local edits.",
         "Ecosystem: user manual, verification environment, FPGA APU, tutorials, CV-X-IF support, and a performance model for microarchitecture studies"
       ],
       "keyFactsZh": [
@@ -24,6 +25,7 @@
         "配置边界：指令集扩展、S/U 特权级、MMU、TLB 和页表遍历能力均取决于配置，并非整个家族统一具备",
         "嵌入式实例：CV32A60X、CV32A65X 均关闭 MMU、S/U 模式和 A 扩展；运行 Linux 需要选择相应的应用级配置",
         "成熟度：CV32A60X v5.3 已达到 OpenHW TRL-5，其他配置需要分别确认成熟度，不能以家族整体代替",
+        "依赖准备：首次克隆或拉取更新后，运行 ./cook.py git-dependencies 初始化或更新子模块，并应用 CVA6 所需的补丁。如果子模块有本地修改，先阅读依赖指南。",
         "配套资源：用户手册、验证环境、FPGA APU、教程、CV-X-IF 支持及微架构性能模型"
       ],
       "furtherResources": [
@@ -31,6 +33,11 @@
           "label": "CVA6 User Manual",
           "url": "https://docs.openhwgroup.org/projects/cva6-user-manual/",
           "note": "official documentation on ReadTheDocs"
+        },
+        {
+          "label": "CVA6 submodule and patch guide",
+          "url": "https://github.com/openhwfoundation/cva6/blob/1649f3e5f98c6059dbaf1b924e25b5297a9a66e6/tutorials/developer/submodule_patches.md",
+          "note": "dependency setup and handling local changes"
         },
         {
           "label": "CORE-V family roadmap & release table",
@@ -73,6 +80,7 @@
       "verifiedAt": "2026-09-12",
       "sourceUrls": [
         "https://docs.openhwgroup.org/projects/cva6-user-manual/",
+        "https://github.com/openhwfoundation/cva6/blob/1649f3e5f98c6059dbaf1b924e25b5297a9a66e6/tutorials/developer/submodule_patches.md",
         "https://github.com/openhwgroup/core-v-cores",
         "https://github.com/openhwgroup/cva6/blob/master/RESOURCES.md",
         "https://github.com/orgs/openhwgroup/projects/3/views/7",
@@ -86,7 +94,7 @@
         "https://github.com/openhwgroup/cva6",
         "https://github.com/openhwgroup/.github/blob/main/profile/README.md"
       ],
-      "sourceCount": 13,
+      "sourceCount": 14,
       "confidence": 0.95
     },
     "cv32e40p": {
@@ -1272,20 +1280,20 @@
       "confidence": 0.95
     },
     "cva6-dcls": {
-      "tagline": "cva6-dcls 是 CVA6 的 Dual-Core Lock-Step 平台仓库；README 目前只有 \"Under construction...\"，站内按早期实验项目处理。",
-      "summary": "cva6-dcls is an early-stage dual-core lockstep platform for CVA6. Its public repository confirms the DCLS scope and shows current development activity, but it does not yet publish enough architecture, configuration, safety-mechanism, or verification detail for an engineering evaluation. Readers can use it to follow emerging lockstep work; anyone selecting a design today should also examine CVA6-Safe, whose public subsystem behavior is documented in greater detail.",
-      "summaryZh": "cva6-dcls 是一套处于早期阶段的 CVA6 双核锁步平台。公开仓库确认了 DCLS 方向，也显示项目仍有开发活动，但目前尚未提供足够的架构、配置、安全机制和验证资料，不能据此完成工程选型。读者可以用它跟踪新的锁步工作；如果当前就需要评估可用设计，还应同时查看公开行为说明更完整的 CVA6-Safe。",
+      "tagline": "CVA6 双核锁步模块的项目入口；已检查的公开版本没有 RTL 或验证结果。",
+      "summary": "CVA6-DCLS is the repository for a proposed dual-core lockstep module for CVA6. In a lockstep design, two cores execute the same work so that differences can reveal faults. As of 10 December 2026, the public default branch identifies that goal but contains no module RTL, integration guide, or verification results. For a separate CVA6 subsystem with documented lockstep and split modes, see CVA6-Safe.",
+      "summaryZh": "CVA6-DCLS 面向 CVA6 双核锁步：两个核心执行相同的任务，通过比较结果发现可能的故障。截至 2026 年 12 月 10 日，公开默认分支说明了这个目标，但未提供模块 RTL、集成指南或验证结果。若要评估已有文档的锁步与独立运行模式，可参考另一个项目 CVA6-Safe。",
       "keyFacts": [
         "Confirmed scope: dual-core lockstep module/platform for the CVA6 processor core",
         "Documentation state: public project documentation is still marked under construction",
-        "Evidence limit: detailed architecture, safety mechanisms, configuration options, and verification results are not yet public",
-        "Activity context: development continued in 2026, but activity alone does not establish technical maturity"
+        "Evidence limit: the inspected repository does not document detailed architecture, safety mechanisms, configuration options, or verification results",
+        "Evaluation boundary: the public material does not establish fault coverage, certification, or readiness for integration"
       ],
       "keyFactsZh": [
         "已确认范围：面向 CVA6 处理器核心的双核锁步模块/平台",
         "文档状态：公开项目文档仍标为建设中",
-        "证据边界：详细架构、安全机制、配置选项和验证结果尚未公开",
-        "活跃度：2026 年仍有开发活动，但活跃本身不能证明技术成熟度"
+        "证据边界：核查版本的仓库没有给出详细架构、安全机制、配置选项或验证结果",
+        "评估边界：现有公开资料不足以判断故障覆盖率、认证情况或能否直接集成"
       ],
       "furtherResources": [
         {
@@ -1306,33 +1314,34 @@
       ],
       "reviewStatus": "reviewed",
       "sourceTier": "official",
-      "verifiedAt": "2026-07-16",
+      "verifiedAt": "2026-12-10",
       "sourceUrls": [
         "https://github.com/openhwgroup/cva6",
         "https://github.com/openhwgroup/cva6-safe",
         "https://docs.openhwgroup.org/projects/cva6-user-manual/",
+        "https://github.com/openhwfoundation/cva6-dcls/tree/fe0f087c0a27e0e0b80c9bca0efea1bc55d84be8",
         "https://github.com/openhwgroup/cva6-dcls"
       ],
-      "sourceCount": 4,
+      "sourceCount": 5,
       "confidence": 0.95
     },
     "cvfpu": {
-      "tagline": "CVFPU/FPnew 是可参数化 floating-point unit；README 写的是 aims to be IEEE 754-2008 compliant，不能直接写成完全符合。",
-      "summary": "CVFPU, also known as FPnew, is a parameterized SystemVerilog floating-point unit for processors and accelerators. Its built-in formats are FP32, FP64, FP16, FP8, and FP16ALT, with configurable operations, pipeline behavior, and optional packed SIMD. Other exponent and mantissa widths require extending the format definitions and checking the affected operations and verification coverage; binary128 is not a built-in selectable format. The design serves both conventional RISC-V floating point and transprecision research. It targets IEEE 754-2008 behavior, with documented rounding and inexact-flag limitations in the optional PULP DivSqrt implementation.",
-      "summaryZh": "CVFPU（FPnew）是一款可参数化的 SystemVerilog 浮点单元，面向处理器与加速器。当前内置 FP32、FP64、FP16、FP8 和 FP16ALT 格式，可配置运算集合、流水线方式及 packed SIMD。其他指数和尾数位宽需要扩展格式定义，并检查受影响的运算与验证覆盖；binary128 不是现成可选的内置格式。它既适合常规 RISC-V 浮点计算，也适合混合精度研究。项目目标是实现 IEEE 754-2008 行为，但可选 PULP DivSqrt 实现在部分场景存在舍入和 inexact 标志限制。",
+      "tagline": "CVFPU/FPnew 是可参数化 floating-point unit；运算和精度组合取决于所选运算单元。",
+      "summary": "CVFPU, also known as FPnew, is a parameterized SystemVerilog floating-point unit for processors and accelerators. Its built-in formats are FP32, FP64, FP16, FP8, and FP16ALT, with configurable operations, pipeline behavior, and optional packed SIMD. Other exponent and mantissa widths require extending the format definitions and checking the affected operations and verification coverage; binary128 is not a built-in selectable format. The design serves both conventional RISC-V floating point and transprecision research. Support for a format does not imply support for every operation: the reviewed develop revision provides no FP8 division or square root.",
+      "summaryZh": "CVFPU（FPnew）是一款可参数化的 SystemVerilog 浮点单元，面向处理器与加速器。当前内置 FP32、FP64、FP16、FP8 和 FP16ALT 格式，可配置运算集合、流水线方式及 packed SIMD。其他指数和尾数位宽需要扩展格式定义，并检查受影响的运算与验证覆盖；binary128 不是现成可选的内置格式。它既适合常规 RISC-V 浮点计算，也适合混合精度研究。内置某种格式不代表所有运算都支持它：本次核查的 develop 版本不支持 FP8 除法与平方根。",
       "keyFacts": [
         "Design: parameterized SystemVerilog floating-point unit also known as FPnew",
         "Built-in formats: FP32, FP64, FP16, FP8, and FP16ALT; additional formats require changes to the package definitions and corresponding verification",
         "Operations: arithmetic, fused multiply-add, division, square root, comparisons, conversions, classification, and optional packed SIMD",
-        "Standards posture: designed to target IEEE 754-2008 behavior, without an unconditional compliance claim",
-        "Known limitation: the PULP DivSqrt option has rounding and inexact-flag issues in some cases"
+        "Verification: the early FlexFloat-based reference model in tb/ is no longer maintained there; use the dedicated CVFPU-UVM environment for verification",
+        "Division and square root: TH32 (from OpenE906) handles FP32 only; THMULTI (from OpenC910) handles FP64, FP32, FP16 and FP16ALT. Neither unit supports FP8."
       ],
       "keyFactsZh": [
         "设计：高度参数化的 SystemVerilog 浮点单元，也称 FPnew",
         "内置格式：FP32、FP64、FP16、FP8 和 FP16ALT；其他格式需要修改 package 定义并补充相应验证",
         "运算：算术、融合乘加、除法、平方根、比较、转换、分类和可选 packed SIMD",
-        "标准定位：目标是实现 IEEE 754-2008 行为，但没有无条件完全符合的声明",
-        "已知限制：PULP DivSqrt 选项在部分场景存在舍入和 inexact flag 问题"
+        "验证入口：tb/ 中早期使用的 FlexFloat 参考模型在此仓库已不再维护；验证工作请从独立的 CVFPU-UVM 环境入手",
+        "除法与平方根：源自 OpenE906 的 TH32 仅支持 FP32；源自 OpenC910 的 THMULTI 支持 FP64、FP32、FP16 和 FP16ALT。两者都不支持 FP8。"
       ],
       "furtherResources": [
         {
@@ -1363,19 +1372,20 @@
       ],
       "reviewStatus": "reviewed",
       "sourceTier": "official",
-      "verifiedAt": "2026-09-12",
+      "verifiedAt": "2026-12-10",
       "sourceUrls": [
         "https://github.com/openhwgroup/cvfpu/blob/develop/docs/README.md",
         "https://github.com/openhwgroup/cvfpu-uvm",
         "https://doi.org/10.1109/TVLSI.2020.3044752",
         "https://arxiv.org/abs/2007.01530",
         "https://github.com/openhwgroup/cva6",
-        "https://github.com/openhwgroup/cvfpu/blob/355c388e/src/fpnew_pkg.sv",
-        "https://github.com/openhwgroup/cvfpu/blob/355c388e/docs/README.md#adding-custom-formats",
+        "https://github.com/openhwfoundation/cvfpu/blob/e02e0ad8d9871d0ac3ba032151d9049141a2ea27/README.md#cvfpu-validation-and-verification",
+        "https://github.com/openhwfoundation/cvfpu/blob/e02e0ad8d9871d0ac3ba032151d9049141a2ea27/src/fpnew_pkg.sv",
+        "https://github.com/openhwfoundation/cvfpu/blob/e02e0ad8d9871d0ac3ba032151d9049141a2ea27/docs/README.md#adding-custom-formats",
         "https://github.com/openhwgroup/cvfpu",
         "https://github.com/openhwgroup/cvfpu/blob/develop/CITATION.cff"
       ],
-      "sourceCount": 9,
+      "sourceCount": 10,
       "confidence": 0.95
     },
     "cv-hpdcache": {
@@ -1549,8 +1559,8 @@
     },
     "obi": {
       "tagline": "obi 是 OpenBus Interface (OBI) 规范的维护仓库；OBI 是 CORE-V 核心（如 CV32E40P/CVE2）指令与数据接口使用的总线协议。",
-      "summary": "OBI is the specification repository for the OpenBus Interface, a lightweight on-chip protocol used by several CORE-V embedded processors for instruction and data-memory access. The repository publishes versioned specification documents rather than RTL, while processor manuals and verification projects provide concrete master, slave, and agent implementations. Use it when integrating a CORE-V memory interface or building compatible interconnect and verification components.",
-      "summaryZh": "OBI 是 OpenBus Interface 的规范仓库，这是一种被多个 CORE-V 嵌入式处理器用于取指和数据访存的轻量级片上协议。仓库发布的是带版本的规范文档，而不是 RTL；具体 master、slave 和验证 agent 的实现分布在处理器手册及验证项目中。集成 CORE-V 存储接口，或开发兼容互连与验证组件时，应从这里确认协议定义。",
+      "summary": "OBI is the specification repository for the OpenBus Interface, a lightweight on-chip protocol used by several CORE-V embedded processors for instruction and data-memory access. The repository publishes versioned specification documents rather than RTL, while processor manuals document the interfaces and the corresponding core and verification repositories provide implementations. Use it when integrating a CORE-V memory interface or building compatible interconnect and verification components.",
+      "summaryZh": "OBI 是 OpenBus Interface 的规范仓库，这是一种被多个 CORE-V 嵌入式处理器用于取指和数据访存的轻量级片上协议。仓库发布的是带版本的规范文档，而不是 RTL；处理器手册说明接口行为，具体协议逻辑和验证 agent 则位于相应的核心与验证仓库。集成 CORE-V 存储接口，或开发兼容互连与验证组件时，应从这里确认协议定义。",
       "keyFacts": [
         "Integration boundary: select the OBI version implemented by the target core and peripheral; the newest specification does not automatically describe every existing core interface",
         "Artifact type: versioned protocol specification rather than RTL",
@@ -2171,7 +2181,7 @@
       "furtherResources": [
         {
           "label": "Unified Access Platform",
-          "url": "https://openhwgroup.github.io/uap/unified-access.html",
+          "url": "https://openhwfoundation.github.io/uap/unified-access.html",
           "note": "published catalogue interface"
         },
         {
@@ -2194,7 +2204,7 @@
       "sourceTier": "official",
       "verifiedAt": "2026-09-12",
       "sourceUrls": [
-        "https://openhwgroup.github.io/uap/unified-access.html",
+        "https://openhwfoundation.github.io/uap/unified-access.html",
         "https://openhwfoundation.org/our-work/projects/",
         "https://tristan-project.eu/",
         "https://isolde-project.eu/",

@@ -761,6 +761,7 @@ export function PublishedClassroomPlayer(props: PublishedClassroomPlayerProps) {
   if (isVisualClassroom(props.classroom)) {
     return (
       <Cva6OverviewPlayer
+        standalone={props.standalone}
         classroom={props.classroom}
         locale={props.locale === "zh" ? "zh" : "en"}
       />

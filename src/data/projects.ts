@@ -111,7 +111,7 @@ const verifiedClassification: Record<string, VerifiedClassification> = {
   "cv-hpdcache": { category: ["ip"] },
   "core-v-xif": { category: ["ip", "docs"] },
   "cv-mesh": { category: ["ip"] },
-  obi: { category: ["ip", "docs"] },
+  obi: { category: ["docs", "ip"] },
 
   "corev-gcc": { category: ["tools"] },
   "corev-binutils-gdb": { category: ["tools"] },
@@ -660,7 +660,7 @@ export const projects: Project[] = [
     id: "cva6-dcls",
     name: "CVA6 DCLS",
     description:
-      "cva6-dcls is a dual-core lock-step (DCLS) platform for the CVA6 RISC-V processor core. Its README is currently a placeholder marked under construction, so it is treated as an early-stage experimental project.",
+      "CVA6-DCLS is a proposed dual-core lockstep module for CVA6. The reviewed public revision does not provide RTL, integration instructions, or verification results.",
     category: ["soc"],
     tags: ["Lockstep", "DCLS", "Safety", "CVA6"],
     status: "experimental",
@@ -676,7 +676,7 @@ export const projects: Project[] = [
     id: "cvfpu",
     name: "CVFPU",
     description:
-      "CVFPU (FPnew) is a parametric floating-point unit written in SystemVerilog, supporting standard RISC-V formats and transprecision formats. The project aims to be IEEE 754-2008 compliant and supports configurable exponent/mantissa widths, multiple concurrent formats (including half, single, double, and quad precision), fused multiply-add, division, square root, conversions, comparisons, status flags, and optional packed-SIMD variants.",
+      "CVFPU (FPnew) is a parameterized SystemVerilog floating-point unit. Its five built-in formats are FP32, FP64, FP16, FP8, and FP16ALT. Available operations depend on the configuration; FP8 division and square root are not supported in the reviewed develop revision.",
     category: ["ip"],
     tags: ["FPU", "Floating Point", "IEEE 754", "SystemVerilog", "Parametric"],
     status: "active",
@@ -738,7 +738,7 @@ export const projects: Project[] = [
     name: "OBI (OpenBus Interface)",
     description:
       "obi is the repository that maintains the OpenBus Interface (OBI) specification. OBI is the bus protocol used by CORE-V cores such as CV32E40P and CV32E20 for their instruction and data memory interfaces.",
-    category: ["ip"],
+    category: ["docs", "ip"],
     tags: ["Bus Interface", "Specification", "OBI"],
     status: "stable",
     github: "https://github.com/openhwgroup/obi",
@@ -905,10 +905,11 @@ export const projects: Project[] = [
     name: "UAP (Unified Access Platform)",
     description:
       "UAP is the European Unified RISC-V IP Access Platform, a structured entry point that catalogues, documents, and promotes RISC-V IP assets initially developed in European research projects such as TRISTAN and ISOLDE. It acts as a static unified access page pointing to repositories hosted on the OpenHW Foundation GitHub.",
-    category: ["ip", "docs"],
+    category: ["docs", "ip"],
     tags: ["EU Projects", "IP Catalogue", "TRISTAN", "ISOLDE"],
     status: "active",
     github: "https://github.com/openhwgroup/uap",
+    docs: "https://openhwfoundation.github.io/uap/unified-access.html",
     stars: 27,
     forks: 52,
     language: "JavaScript",
