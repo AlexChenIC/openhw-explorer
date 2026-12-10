@@ -32,14 +32,14 @@ UAP（European Unified RISC-V IP Access Platform）是一套用于发现欧洲 R
 
 ## Further resources
 
-- [Unified Access Platform](https://openhwgroup.github.io/uap/unified-access.html) — published catalogue interface
+- [Unified Access Platform](https://openhwfoundation.github.io/uap/unified-access.html) — published catalogue interface
 - [OpenHW projects](https://openhwfoundation.org/our-work/projects/) — official project context
 - [TRISTAN project](https://tristan-project.eu/) — one of the European source initiatives named by UAP
 - [ISOLDE project](https://isolde-project.eu/) — another source initiative named by UAP
 
 ## 项目概述
 
-UAP（Unified RISC-V Access Platform）是 OpenHW 官网 Projects 页列出的正式项目。README 将其定位为一个"static unified access page"：集中呈现欧洲研究项目（TRISTAN、ISOLDE、Rigoletto 等）产出的 RISC-V 硬件/软件 IP 的成熟度、可用性、许可与集成流程信息，目标是提升可见性、促进互操作与文档一致性。平台页面发布在 openhwgroup.github.io/uap。仓库版权归 Eclipse Foundation，采用 EPL-2.0。
+UAP（Unified RISC-V Access Platform）是 OpenHW 官网 Projects 页列出的正式项目。README 将其定位为一个"static unified access page"：集中呈现欧洲研究项目（TRISTAN、ISOLDE、Rigoletto 等）产出的 RISC-V 硬件/软件 IP 的成熟度、可用性、许可与集成流程信息，目标是提升可见性、促进互操作与文档一致性。平台页面发布在 openhwfoundation.github.io/uap。仓库版权归 Eclipse Foundation，采用 EPL-2.0。
 
 ## 事实核查要点
 
@@ -50,6 +50,6 @@ UAP（Unified RISC-V Access Platform）是 OpenHW 官网 Projects 页列出的�
 ## 主要来源
 
 - https://github.com/openhwgroup/uap
-- https://openhwgroup.github.io/uap/unified-access.html
+- https://openhwfoundation.github.io/uap/unified-access.html
 - https://openhwfoundation.org/our-work/projects/
 - https://tristan-project.eu/

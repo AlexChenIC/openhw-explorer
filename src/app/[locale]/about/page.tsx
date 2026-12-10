@@ -27,10 +27,10 @@ export async function generateMetadata({ params }: AboutPageProps): Promise<Meta
   const description = t("subtitle");
 
   return {
-    title,
+    title: { absolute: title },
     description,
     openGraph: {
-      title: `${title} | OpenHW Explorer`,
+      title,
       description,
     },
     alternates: {

@@ -6,11 +6,11 @@
 
 ## Public summary
 
-OBI is the specification repository for the OpenBus Interface, a lightweight on-chip protocol used by several CORE-V embedded processors for instruction and data-memory access. The repository publishes versioned specification documents rather than RTL, while processor manuals and verification projects provide concrete master, slave, and agent implementations. Use it when integrating a CORE-V memory interface or building compatible interconnect and verification components.
+OBI is the specification repository for the OpenBus Interface, a lightweight on-chip protocol used by several CORE-V embedded processors for instruction and data-memory access. The repository publishes versioned specification documents rather than RTL, while processor manuals document the interfaces and the corresponding core and verification repositories provide implementations. Use it when integrating a CORE-V memory interface or building compatible interconnect and verification components.
 
 ## 中文介绍
 
-OBI 是 OpenBus Interface 的规范仓库，这是一种被多个 CORE-V 嵌入式处理器用于取指和数据访存的轻量级片上协议。仓库发布的是带版本的规范文档，而不是 RTL；具体 master、slave 和验证 agent 的实现分布在处理器手册及验证项目中。集成 CORE-V 存储接口，或开发兼容互连与验证组件时，应从这里确认协议定义。
+OBI 是 OpenBus Interface 的规范仓库，这是一种被多个 CORE-V 嵌入式处理器用于取指和数据访存的轻量级片上协议。仓库发布的是带版本的规范文档，而不是 RTL；处理器手册说明接口行为，具体协议逻辑和验证 agent 则位于相应的核心与验证仓库。集成 CORE-V 存储接口，或开发兼容互连与验证组件时，应从这里确认协议定义。
 
 ## Key facts
 
@@ -41,7 +41,7 @@ obi 仓库 README 很简短："Repository that maintains the OpenBus Interface s
 
 ## 事实核查要点
 
-- 这是规范文档仓库，无 RTL；站内以 ip（接口规范）为主分类、docs 为次分类，状态为 stable（规范已发布，仓库低频维护，最后 push 2023-04）。
+- 这是规范文档仓库，无 RTL；站内以 docs（协议规范）为主分类、ip 为交叉分类，便于集成者检索，状态为 stable（规范已发布，仓库低频维护，最后 push 2023-04）。
 - "CORE-V 核心使用 OBI" 的表述来自 CV32E40P 用户手册与 cv32e20-dv README，不是 obi 仓库本身。
 
 ## 主要来源

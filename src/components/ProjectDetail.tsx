@@ -376,7 +376,7 @@ export function ProjectDetail({
                         ? t("furtherResources.sourceType.officialPurchase")
                         : resource.url.includes("pages.hmc.edu/harris/ddca/rvsocd")
                           ? t("furtherResources.sourceType.companionMaterials")
-                          : resource.url === "https://openhwgroup.github.io/cva6/"
+                          : resource.url === "https://openhwfoundation.github.io/cva6/"
                             ? t("furtherResources.sourceType.ciDashboard")
                             : resource.url.includes("docs.openhwgroup.org")
                               ? t("furtherResources.sourceType.officialDocs")

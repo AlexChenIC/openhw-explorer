@@ -17,7 +17,11 @@ export async function generateMetadata({ params }: HomePageProps): Promise<Metad
   const { locale } = await params;
 
   return {
-    title: "OpenHW Explorer - Navigate Open-Source RISC-V Hardware Projects",
+    title: {
+      absolute: locale === "zh"
+        ? "OpenHW Explorer | 开源 RISC-V 项目与课程"
+        : "OpenHW Explorer | Open-source RISC-V projects and courses",
+    },
     description:
       locale === "zh"
         ? "独立社区项目，帮助你探索 OpenHW 开源 RISC-V 处理器、验证环境、SoC、IP 与学习资源。"

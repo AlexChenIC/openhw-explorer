@@ -32,10 +32,13 @@ function PageImage({ scene, onZoom }: { scene: ReviewScene; onZoom?: () => void 
 export function Cva6OverviewPlayer({
   classroom,
   locale,
+  standalone = false,
 }: {
   classroom: ReviewClassroom;
   locale: "zh" | "en";
+  standalone?: boolean;
 }) {
+  const Title = standalone ? "h1" : "h2";
   const zh = locale === "zh";
   const [index, setIndex] = useState(0);
   const [zoom, setZoom] = useState(false);
@@ -96,7 +99,7 @@ export function Cva6OverviewPlayer({
       <header className={styles.header}>
         <div>
           <p>OpenHW Explorer</p>
-          <h1>{classroom.stage.name}</h1>
+          <Title className={styles.stageTitle}>{classroom.stage.name}</Title>
         </div>
         <div className={styles.languages}>
           <a
@@ -113,7 +116,7 @@ export function Cva6OverviewPlayer({
           </a>
         </div>
       </header>
-      <main className={styles.main}>
+      <div className={styles.main}>
         <p className={styles.status}>
           {zh
             ? "Alex Chen 编写的社区课程 · 依据公开技术资料"
@@ -268,7 +271,7 @@ export function Cva6OverviewPlayer({
             ? "Alex Chen 编写的社区课程，依据官方资料进行教学解释。技术资料的版本与配置范围见每页来源。"
             : "A community course authored by Alex Chen, interpreting official materials. Each page preserves source versions and configuration scope."}
         </p>
-      </main>
+      </div>
       {zoom && (
         <dialog
           ref={zoomRef}

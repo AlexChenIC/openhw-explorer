@@ -290,13 +290,13 @@
       }
     },
     {
-      "title": "OpenHW joins RISC-V Hong Kong Day and China Summit technical exchanges",
-      "titleZh": "OpenHW 参与 RISC-V 香港日与中国峰会技术交流",
-      "url": "https://www.ee.cityu.edu.hk/news/2026/10-22-2026",
+      "title": "OpenHW on the agenda at RISC-V Hong Kong Day and the Shenzhen summit",
+      "titleZh": "香港日与深圳峰会议程中的 OpenHW 和 CVA6",
+      "url": "https://cityuhk-calas.github.io/news/26-10-21-riscv-hong-kong-day-2026/",
       "source": "City University of Hong Kong / RISC-V Summit China",
       "publishedAt": "2026-10-21",
-      "summary": "CityUHK's RISC-V Hong Kong Day report lists Florian Wohlrab of OpenHW Foundation and Eclipse Foundation among the afternoon keynote speakers. The official China Summit agenda also lists OpenHW sessions on collaborative commercial-grade processor IP and CVA6 engineering evolution. These sources document community participation and talk topics, not a processor release or the availability of recordings.",
-      "summaryZh": "香港城市大学的 RISC-V 香港日报道将 OpenHW Foundation / Eclipse Foundation 的 Florian Wohlrab 列为下午的主题演讲嘉宾。中国峰会官方议程另列有 OpenHW 关于协作开发商用级处理器 IP 和 CVA6 工程演进的演讲，可据此了解团队近期的技术交流方向。",
+      "summary": "CityUHK's CALAS laboratory reports that it hosted RISC-V Hong Kong Day on October 21. The summit agenda lists OpenHW's Florian Wohlrab for an afternoon keynote in Hong Kong and, on October 20 in Shenzhen, sessions on commercial-grade open processor IP and CVA6 engineering.",
+      "summaryZh": "香港城市大学 CALAS 实验室报道，RISC-V 香港日于 10 月 21 日在该校举办。峰会官方议程将 OpenHW 的 Florian Wohlrab 列为香港日下午的主题演讲嘉宾；10 月 20 日的深圳议程另列有商用级开放处理器 IP 和 CVA6 工程演进两场报告。",
       "tags": [
         "OpenHW",
         "CVA6",
@@ -309,9 +309,9 @@
       "reviewStatus": "curated",
       "addedAt": "2026-11-09T14:19:05Z",
       "dateEvidence": {
-        "url": "https://www.ee.cityu.edu.hk/en/news/2026/10-22-2026",
-        "locator": "Visible article date 21 Oct 2026 (not the URL's 10-22 slug); full organizer report explicitly names Florian Wohlrab. Official summit agenda confirms October 20 OpenHW/CVA6 talk titles and October 21 Hong Kong Day. No recording or release inferred.",
-        "checkedAt": "2026-11-09"
+        "url": "https://cityuhk-calas.github.io/news/26-10-21-riscv-hong-kong-day-2026/",
+        "locator": "CALAS dates its recap October 21 and confirms that the event took place. Speaker and session details come from the October 20 Shenzhen and October 21 Hong Kong sections of the official summit agenda, not from the recap.",
+        "checkedAt": "2026-12-10"
       },
       "relatedSources": [
         {

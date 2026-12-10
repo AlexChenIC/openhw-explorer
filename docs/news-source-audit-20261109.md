@@ -3,6 +3,14 @@
 Reviewed on 2026-11-09. This is a targeted OpenHW source audit, not a repeat of
 the earlier daily pass over 149 ecosystem candidates.
 
+## December 10 source correction
+
+The CityUHK department URL recorded below no longer serves the article. The
+[CALAS recap](https://cityuhk-calas.github.io/news/26-10-21-riscv-hong-kong-day-2026/)
+confirms the October 21 event and its date. The [summit agenda](https://riscv-summit-china.org/en/agenda/),
+not that recap, names the scheduled Hong Kong speaker and the Shenzhen talks.
+The archive now distinguishes those claims; this was a correction, not a new story or a daily review.
+
 ## Sources and decisions
 
 - Foundation event listing: https://openhwfoundation.org/events/ still lists
