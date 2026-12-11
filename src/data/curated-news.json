@@ -3,6 +3,54 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "lowRISC takes on Caliptra community management and operational governance",
+      "titleZh": "lowRISC 承担 Caliptra 社区管理与运营治理",
+      "url": "https://lowrisc.org/news/lowrisc-selected-by-the-linux-foundation-to-lead-community-management-and-governance-for-caliptra/",
+      "source": "lowRISC",
+      "publishedAt": "2026-12-10",
+      "summary": "lowRISC has entered an engagement with The Linux Foundation to provide community management, operational governance and compliance collateral support for Caliptra. The open-source silicon root-of-trust project remains hosted by CHIPS Alliance. The agreement adds stewardship support for its growing development ecosystem.",
+      "summaryZh": "lowRISC 宣布与 Linux 基金会达成合作，为 Caliptra 提供社区管理、运营治理及合规资料支持。该开源芯片信任根项目仍由 CHIPS Alliance 托管，此次合作为其不断扩大的开发生态增加项目运营支持。",
+      "tags": [
+        "Caliptra",
+        "Open Silicon",
+        "Governance",
+        "Root of Trust"
+      ],
+      "sourceTier": "official",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-11T07:32:12.226423+00:00",
+      "dateEvidence": {
+        "url": "https://lowrisc.org/news/lowrisc-selected-by-the-linux-foundation-to-lead-community-management-and-governance-for-caliptra/",
+        "locator": "Full original announcement read; original datePublished December10,2026. Newsroom visible date corroborates metadata; engagement does not claim certification or a silicon release.",
+        "checkedAt": "2026-12-11"
+      }
+    },
+    {
+      "title": "Renode adds Silicon Labs targets for firmware and multi-node testing",
+      "titleZh": "Renode 扩展 Silicon Labs 平台支持，用于固件与多节点测试",
+      "url": "https://antmicro.com/blog/2026/12/silicon-labs-and-antmicro-accelerate-development-with-renode",
+      "source": "Antmicro / Silicon Labs",
+      "publishedAt": "2026-12-10",
+      "summary": "Antmicro and Silicon Labs announce Renode support for EFR32xG24, EFR32xG26 and SiXG301 devices. Developers can run firmware binaries on virtual targets and exercise multi-node communications and CI workflows. The companies report an internal 32-node laptop test; RF, analog, power and full-system validation still require physical hardware.",
+      "summaryZh": "Antmicro 与 Silicon Labs 宣布 Renode 支持 EFR32xG24、EFR32xG26 和 SiXG301 器件，可在虚拟目标上运行固件二进制，开展多节点通信测试及 CI 工作流。双方报告了内部在笔记本上运行 32 节点的测试；射频、模拟、电源及完整系统验证仍需实物硬件。",
+      "tags": [
+        "Renode",
+        "Simulation",
+        "Verification",
+        "Toolchain"
+      ],
+      "sourceTier": "trusted",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-11T07:32:12.226423+00:00",
+      "dateEvidence": {
+        "url": "https://antmicro.com/blog/2026/12/silicon-labs-and-antmicro-accelerate-development-with-renode",
+        "locator": "Full original announcement read; original datePublished December10,2026. Silicon Labs official quick-start documentation cross-checked; 32-node result attributed to internal testing, no independent benchmark claim.",
+        "checkedAt": "2026-12-11"
+      }
+    },
+    {
       "title": "Renode automotive demo links NPU inference with CARLA co-simulation",
       "titleZh": "Renode 汽车演示连接 NPU 推理与 CARLA 协同仿真",
       "url": "https://antmicro.com/blog/2026/12/development-flow-for-automotive-ml-apps-with-renode-and-project-solas",
