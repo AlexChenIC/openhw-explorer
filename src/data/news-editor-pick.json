@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-13",
+  "reviewedOn": "2026-12-14",
   "digestUpdatedAt": "2026-12-11T07:32:12.370Z",
   "pick": {
-    "url": "https://github.com/chipsalliance/caliptra-sw/releases/tag/rom-1.2.1",
-    "selectedOn": "2026-12-07",
-    "expiresOn": "2026-12-14",
+    "url": "https://antmicro.com/blog/2026/11/automated-interconnect-generation-with-omnibus",
+    "selectedOn": "2026-12-14",
+    "expiresOn": "2026-12-20",
     "reason": {
-      "en": "Boot-image bounds checks and protected manifest authentication strengthen an open root of trust; the required firmware 1.3.2 pairing gives integrators an actionable compatibility check.",
-      "zh": "启动镜像边界检查与受保护的清单认证强化开源信任根；必须配套固件 1.3.2 的要求，为集成者提供明确的兼容性检查依据。"
+      "en": "A concrete YAML-to-RTL interconnect workflow combines PULP components, automatic protocol and clock-domain adapters, and documented cocotb/Verilator tests—useful evidence for teams automating SoC integration.",
+      "zh": "具体的 YAML 到 RTL 互连生成流程，结合 PULP 组件、自动协议与时钟域适配，以及文中说明的 cocotb/Verilator 测试，为自动化 SoC 集成提供实用参考。"
     }
   }
 }
