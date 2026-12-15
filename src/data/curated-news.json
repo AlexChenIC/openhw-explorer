@@ -3,6 +3,31 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "Antmicro details triple-core voting and recovery in VeeR EL2",
+      "titleZh": "Antmicro 详解 VeeR EL2 三核多数表决与故障恢复",
+      "url": "https://antmicro.com/blog/2026/12/triple-modular-redundancy-in-veer-el2",
+      "source": "Antmicro / CHIPS Alliance",
+      "publishedAt": "2026-12-11",
+      "summary": "Antmicro describes a VeeR EL2 triple modular redundancy design with three synchronized cores, output majority voting and register-state recovery. The public repository includes RTL, block tests and a Faultergeist fault-injection flow. The linked reference manual still marks complete TMR functionality as unfinished, so this is an engineering implementation report rather than a completed release.",
+      "summaryZh": "Antmicro 介绍 VeeR EL2 的三模冗余设计：三个同步处理器核通过输出多数表决及寄存器状态恢复应对故障。公开仓库包含 RTL、模块级测试和 Faultergeist 故障注入流程。链接的参考手册仍注明完整 TMR 功能尚未实现，因此这是一份工程实现报告，而非已完成的版本发布。",
+      "tags": [
+        "VeeR",
+        "RISC-V",
+        "Fault Tolerance",
+        "Verification",
+        "RTL"
+      ],
+      "sourceTier": "trusted",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-15T07:56:29.146880+00:00",
+      "dateEvidence": {
+        "url": "https://antmicro.com/blog/2026/12/triple-modular-redundancy-in-veer-el2",
+        "locator": "Original visible December11,2026 date, article:published_time and datePublished agree. Full article read; linked CHIPS Alliance RTL/tests/tools and reference manual at d83591a0935abb00dbf2ad7d29aa61452e821920 checked. Manual explicitly says full TMR functionality is unfinished; no radiation/silicon qualification inferred.",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
       "title": "lowRISC takes on Caliptra community management and operational governance",
       "titleZh": "lowRISC 承担 Caliptra 社区管理与运营治理",
       "url": "https://lowrisc.org/news/lowrisc-selected-by-the-linux-foundation-to-lead-community-management-and-governance-for-caliptra/",

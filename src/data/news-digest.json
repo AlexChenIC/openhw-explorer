@@ -1,16 +1,16 @@
 {
-  "weekOf": "2026-12-11",
-  "generatedAt": "2026-12-11T07:32:12.370Z",
+  "weekOf": "2026-12-15",
+  "generatedAt": "2026-12-15T07:56:29.666Z",
   "stats": {
-    "totalRelevant": 182,
-    "totalSources": 65,
+    "totalRelevant": 183,
+    "totalSources": 66,
     "topTags": [
       {
-        "tag": "EDA",
-        "count": 56
+        "tag": "RISC-V",
+        "count": 57
       },
       {
-        "tag": "RISC-V",
+        "tag": "EDA",
         "count": 56
       },
       {
@@ -23,7 +23,7 @@
       },
       {
         "tag": "Verification",
-        "count": 45
+        "count": 46
       }
     ]
   },
@@ -94,7 +94,7 @@
         "zh": "RISC-V 生态"
       },
       "icon": "cpu",
-      "count": 60,
+      "count": 61,
       "items": [
         {
           "title": "Antmicro and Nuvoton advance NPCR1 OpenTitan support in Renode",
@@ -1111,6 +1111,29 @@
       "highlightRank": 12,
       "titleZh": "Tenstorrent tt-metal v0.75.0 推进 Quasar、Blackhole、TT-NN 与模型流程",
       "summaryZh": "Tenstorrent 发布 tt-metal v0.75.0，这是其开放 AI accelerator stack 的最新正式版；更新覆盖 Quasar 与 Blackhole 的 LLK、Metalium、TT-NN 改动，SFPU accuracy 与 tiny-tile 支持、trace/fabric 改进、fused MoE 与 SDPA 修复，以及 Llama、Qwen、Kimi、Gemma、DeepSeek 等 workload 的 model bring-up。"
+    },
+    {
+      "title": "Antmicro details triple-core voting and recovery in VeeR EL2",
+      "url": "https://antmicro.com/blog/2026/12/triple-modular-redundancy-in-veer-el2",
+      "source": "Antmicro / CHIPS Alliance",
+      "publishedAt": "2026-12-11",
+      "addedAt": "2026-12-15T07:56:29.146880+00:00",
+      "summary": "Antmicro describes a VeeR EL2 triple modular redundancy design with three synchronized cores, output majority voting and register-state recovery. The public repository includes RTL, block tests and a Faultergeist fault-injection flow. The linked reference manual still marks complete TMR functionality as unfinished, so this is an engineering implementation report rather than a completed release.",
+      "author": "",
+      "relevanceScore": 5,
+      "tags": [
+        "VeeR",
+        "RISC-V",
+        "Fault Tolerance",
+        "Verification",
+        "RTL"
+      ],
+      "language": "en",
+      "sourceTier": "trusted",
+      "reviewStatus": "curated",
+      "curated": true,
+      "titleZh": "Antmicro 详解 VeeR EL2 三核多数表决与故障恢复",
+      "summaryZh": "Antmicro 介绍 VeeR EL2 的三模冗余设计：三个同步处理器核通过输出多数表决及寄存器状态恢复应对故障。公开仓库包含 RTL、模块级测试和 Faultergeist 故障注入流程。链接的参考手册仍注明完整 TMR 功能尚未实现，因此这是一份工程实现报告，而非已完成的版本发布。"
     },
     {
       "title": "lowRISC takes on Caliptra community management and operational governance",
@@ -5007,6 +5030,7 @@
     "Ainekko / GlobeNewswire",
     "Angelo Jacobo / Open IP Hub",
     "Antmicro",
+    "Antmicro / CHIPS Alliance",
     "Antmicro / Silicon Labs",
     "Antmicro Blog",
     "Apache TVM (GitHub)",
