@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-15",
-  "digestUpdatedAt": "2026-12-15T07:56:29.666Z",
+  "reviewedOn": "2026-12-16",
+  "digestUpdatedAt": "2026-12-16T08:35:17.183Z",
   "pick": {
-    "url": "https://antmicro.com/blog/2026/11/automated-interconnect-generation-with-omnibus",
-    "selectedOn": "2026-12-14",
-    "expiresOn": "2026-12-20",
+    "url": "https://www.chipsalliance.org/news/improving-constrained-randomization-in-verilator/",
+    "selectedOn": "2026-12-16",
+    "expiresOn": "2026-12-23",
     "reason": {
-      "en": "A concrete YAML-to-RTL interconnect workflow combines PULP components, automatic protocol and clock-domain adapters, and documented cocotb/Verilator tests—useful evidence for teams automating SoC integration.",
-      "zh": "具体的 YAML 到 RTL 互连生成流程，结合 PULP 组件、自动协议与时钟域适配，以及文中说明的 cocotb/Verilator 测试，为自动化 SoC 集成提供实用参考。"
+      "en": "A detailed, reproducible account of constrained-random verification: the original article and merged implementation explain sampling, benchmark evidence and fallback limits, helping teams assess stimulus quality in Verilator.",
+      "zh": "约束随机验证的详细可复现工程报告：原文与已合并实现说明采样机制、基准测试证据及回退限制，帮助团队评估 Verilator 的激励质量。"
     }
   }
 }
