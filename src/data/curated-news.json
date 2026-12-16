@@ -3,6 +3,54 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "CHIPS Alliance explains near-uniform constrained randomization in Verilator",
+      "titleZh": "CHIPS Alliance 详解 Verilator 近均匀约束随机采样",
+      "url": "https://www.chipsalliance.org/news/improving-constrained-randomization-in-verilator/",
+      "source": "CHIPS Alliance / Antmicro",
+      "publishedAt": "2026-12-14",
+      "summary": "CHIPS Alliance details Antmicro’s UniGen2-based sampler in Verilator, using randomized XOR partitions and cached solutions to improve constrained-random stimulus distribution. The article reports comparative benchmarks and explains fallback cases. Large solution spaces use a capped heuristic outside the original algorithm’s near-uniformity guarantee; the linked implementation was merged in August.",
+      "summaryZh": "CHIPS Alliance 详解 Antmicro 为 Verilator 实现的 UniGen2 采样器，通过随机 XOR 划分和解缓存改善约束随机激励的分布。文章提供对比基准测试并说明回退情形。大解空间使用受限的启发式路径，不在原算法近均匀性保证范围内；链接的实现已于八月合并。",
+      "tags": [
+        "Verilator",
+        "Verification",
+        "SystemVerilog",
+        "EDA"
+      ],
+      "sourceTier": "official",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-16T08:35:16.879510+00:00",
+      "dateEvidence": {
+        "url": "https://www.chipsalliance.org/news/improving-constrained-randomization-in-verilator/",
+        "locator": "Visible December 14, 2026 and article:published_time verified on original page; full article and merged upstream PR8042 read. August27 merge is distinct from article date; no new release or universal uniformity guarantee inferred.",
+        "checkedAt": "2026-12-16"
+      }
+    },
+    {
+      "title": "Yosys 0.72 adds a formal elaboration workflow and synthesis controls",
+      "titleZh": "Yosys 0.72 新增形式验证展开流程与综合控制选项",
+      "url": "https://github.com/YosysHQ/yosys/releases/tag/v0.72",
+      "source": "YosysHQ / Yosys",
+      "publishedAt": "2026-12-15",
+      "summary": "Yosys 0.72 introduces prep -formal as the recommended elaboration command for formal verification, including SBY and EQY scripts. The release also adds pmux2bmux, an unroll limit for read_verilog and reset signals for the abc clock option. These are concrete workflow changes documented in the stable release notes.",
+      "summaryZh": "Yosys 0.72 新增 prep -formal，发布说明推荐将其用于形式验证的设计展开，包括 SBY 和 EQY 脚本。该版本还加入 pmux2bmux、read_verilog 的展开次数限制，以及 abc 时钟选项的复位信号支持。这些是稳定版发布说明记录的具体流程改进。",
+      "tags": [
+        "Yosys",
+        "EDA",
+        "Formal Verification",
+        "Synthesis"
+      ],
+      "sourceTier": "official",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-16T08:35:16.879510+00:00",
+      "dateEvidence": {
+        "url": "https://github.com/YosysHQ/yosys/releases/tag/v0.72",
+        "locator": "Official GitHub release published_at 2026-12-15T08:09:18Z; draft=false/prerelease=false and full release notes reviewed. No performance or verification-completeness claims added.",
+        "checkedAt": "2026-12-16"
+      }
+    },
+    {
       "title": "Antmicro details triple-core voting and recovery in VeeR EL2",
       "titleZh": "Antmicro 详解 VeeR EL2 三核多数表决与故障恢复",
       "url": "https://antmicro.com/blog/2026/12/triple-modular-redundancy-in-veer-el2",
