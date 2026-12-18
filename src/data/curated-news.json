@@ -3,6 +3,56 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "OpenHW releases CVFPU 1.0.0 with scoped TRL-5 verification evidence",
+      "titleZh": "OpenHW 发布 CVFPU 1.0.0 及限定配置的 TRL-5 验证证据",
+      "url": "https://github.com/openhwfoundation/cvfpu/releases/tag/v1.0.0",
+      "source": "OpenHW Foundation / CVFPU",
+      "publishedAt": "2026-12-17",
+      "summary": "CVFPU 1.0.0 pairs the floating-point RTL with a tagged UVM environment and OpenHW TRL-5 milestone evidence for the CVA6 cv64a60ax FPU wrapper configuration. Integrators must replace PulpDivsqrt with DivSqrtSel and account for the new early_valid_o output. The verification scope excludes SIMD, FP8 and FP16ALT; RMM rounding remains unverified. This is not a whole-core CVA6 sign-off.",
+      "summaryZh": "CVFPU 1.0.0 将浮点 RTL 与带标签的 UVM 环境及 OpenHW TRL-5 里程碑证据配套发布，验证范围限定为 CVA6 cv64a60ax 配置的 FPU 包装模块。集成时须将 PulpDivsqrt 替换为 DivSqrtSel，并适配新增的 early_valid_o 接口。验证不涵盖 SIMD、FP8 和 FP16ALT，RMM 舍入仍未验证；这并非整个 CVA6 核的签核。",
+      "tags": [
+        "OpenHW",
+        "CVFPU",
+        "CVA6",
+        "Verification",
+        "UVM"
+      ],
+      "sourceTier": "official",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-18T07:55:46.242616+00:00",
+      "dateEvidence": {
+        "url": "https://github.com/openhwfoundation/cvfpu/releases/tag/v1.0.0",
+        "locator": "GitHub published_at=2026-12-17T14:21:01Z; draft=false/prerelease=false. Full RTL and paired UVM release notes, tagged READMEs and programs RTL_v1.0.0 milestone README read. Release-scoped milestone distinguishes wrapper-only configuration, exclusions and RMM waiver; broader UVM README has older rounding limitations. No whole-core, all-configuration or silicon qualification claim.",
+        "checkedAt": "2026-12-18"
+      }
+    },
+    {
+      "title": "Antmicro details Kenning 1.0 model conversion and Zephyr trace analysis",
+      "titleZh": "Antmicro 详解 Kenning 1.0 模型转换与 Zephyr 跟踪分析",
+      "url": "https://antmicro.com/blog/2026/12/kenning-1-0-0-release",
+      "source": "Antmicro Blog",
+      "publishedAt": "2026-12-17",
+      "summary": "Antmicro’s technical report explains Kenning 1.0.0 model conversion chains, expanded AI runtime support and Zephelin integration for Zephyr traces in benchmark reports. A RISC-V target example connects model evaluation with runtime and resource analysis. The article was published December 17; the linked stable software release was published November 10.",
+      "summaryZh": "Antmicro 的技术报告介绍 Kenning 1.0.0 的模型转换链、扩展的 AI 运行时支持，以及通过 Zephelin 将 Zephyr 跟踪集成到基准报告的流程。RISC-V 目标平台示例将模型评估与运行时、资源分析相结合。文章发表于 12 月 17 日，链接的稳定软件版本则于 11 月 10 日发布。",
+      "tags": [
+        "RISC-V",
+        "AI",
+        "Toolchain",
+        "Benchmarking",
+        "Zephyr"
+      ],
+      "sourceTier": "trusted",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-18T07:55:46.242616+00:00",
+      "dateEvidence": {
+        "url": "https://antmicro.com/blog/2026/12/kenning-1-0-0-release",
+        "locator": "Original visible time and JSON-LD datePublished December17; canonical exact. Full article and linked v1.0.0 release body read; release published_at November10 distinct from article. No board-count, measured-speedup or new silicon claim.",
+        "checkedAt": "2026-12-18"
+      }
+    },
+    {
       "title": "CHIPS Alliance explains near-uniform constrained randomization in Verilator",
       "titleZh": "CHIPS Alliance 详解 Verilator 近均匀约束随机采样",
       "url": "https://www.chipsalliance.org/news/improving-constrained-randomization-in-verilator/",

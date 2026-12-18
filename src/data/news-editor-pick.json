@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-17",
-  "digestUpdatedAt": "2026-12-16T08:35:17.183Z",
+  "reviewedOn": "2026-12-18",
+  "digestUpdatedAt": "2026-12-18T08:11:17.954Z",
   "pick": {
-    "url": "https://www.chipsalliance.org/news/improving-constrained-randomization-in-verilator/",
-    "selectedOn": "2026-12-16",
-    "expiresOn": "2026-12-23",
+    "url": "https://github.com/openhwfoundation/cvfpu/releases/tag/v1.0.0",
+    "selectedOn": "2026-12-18",
+    "expiresOn": "2026-12-25",
     "reason": {
-      "en": "A detailed, reproducible account of constrained-random verification: the original article and merged implementation explain sampling, benchmark evidence and fallback limits, helping teams assess stimulus quality in Verilator.",
-      "zh": "约束随机验证的详细可复现工程报告：原文与已合并实现说明采样机制、基准测试证据及回退限制，帮助团队评估 Verilator 的激励质量。"
+      "en": "A directly relevant OpenHW integration milestone: paired RTL and UVM releases publish configuration-scoped verification evidence and interface migration requirements, with explicit exclusions that help engineers judge reuse.",
+      "zh": "直接关联 OpenHW 集成的里程碑：配套 RTL 与 UVM 版本公开限定配置的验证证据及接口迁移要求，并明确排除范围，便于工程师判断复用条件。"
     }
   }
 }
