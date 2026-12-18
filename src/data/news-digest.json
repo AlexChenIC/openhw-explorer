@@ -1,9 +1,9 @@
 {
-  "weekOf": "2026-12-16",
-  "generatedAt": "2026-12-16T08:35:17.183Z",
+  "weekOf": "2026-12-18",
+  "generatedAt": "2026-12-18T08:11:17.954Z",
   "stats": {
-    "totalRelevant": 185,
-    "totalSources": 67,
+    "totalRelevant": 187,
+    "totalSources": 68,
     "topTags": [
       {
         "tag": "EDA",
@@ -11,11 +11,11 @@
       },
       {
         "tag": "RISC-V",
-        "count": 57
+        "count": 58
       },
       {
         "tag": "Verification",
-        "count": 47
+        "count": 48
       },
       {
         "tag": "Open Hardware",
@@ -94,7 +94,7 @@
         "zh": "RISC-V 生态"
       },
       "icon": "cpu",
-      "count": 61,
+      "count": 63,
       "items": [
         {
           "title": "Antmicro and Nuvoton advance NPCR1 OpenTitan support in Renode",
@@ -1111,6 +1111,52 @@
       "highlightRank": 12,
       "titleZh": "Tenstorrent tt-metal v0.75.0 推进 Quasar、Blackhole、TT-NN 与模型流程",
       "summaryZh": "Tenstorrent 发布 tt-metal v0.75.0，这是其开放 AI accelerator stack 的最新正式版；更新覆盖 Quasar 与 Blackhole 的 LLK、Metalium、TT-NN 改动，SFPU accuracy 与 tiny-tile 支持、trace/fabric 改进、fused MoE 与 SDPA 修复，以及 Llama、Qwen、Kimi、Gemma、DeepSeek 等 workload 的 model bring-up。"
+    },
+    {
+      "title": "OpenHW releases CVFPU 1.0.0 with scoped TRL-5 verification evidence",
+      "url": "https://github.com/openhwfoundation/cvfpu/releases/tag/v1.0.0",
+      "source": "OpenHW Foundation / CVFPU",
+      "publishedAt": "2026-12-17",
+      "addedAt": "2026-12-18T07:55:46.242616+00:00",
+      "summary": "CVFPU 1.0.0 pairs the floating-point RTL with a tagged UVM environment and OpenHW TRL-5 milestone evidence for the CVA6 cv64a60ax FPU wrapper configuration. Integrators must replace PulpDivsqrt with DivSqrtSel and account for the new early_valid_o output. The verification scope excludes SIMD, FP8 and FP16ALT; RMM rounding remains unverified. This is not a whole-core CVA6 sign-off.",
+      "author": "",
+      "relevanceScore": 13,
+      "tags": [
+        "OpenHW",
+        "CVFPU",
+        "CVA6",
+        "Verification",
+        "UVM"
+      ],
+      "language": "en",
+      "sourceTier": "official",
+      "reviewStatus": "curated",
+      "curated": true,
+      "titleZh": "OpenHW 发布 CVFPU 1.0.0 及限定配置的 TRL-5 验证证据",
+      "summaryZh": "CVFPU 1.0.0 将浮点 RTL 与带标签的 UVM 环境及 OpenHW TRL-5 里程碑证据配套发布，验证范围限定为 CVA6 cv64a60ax 配置的 FPU 包装模块。集成时须将 PulpDivsqrt 替换为 DivSqrtSel，并适配新增的 early_valid_o 接口。验证不涵盖 SIMD、FP8 和 FP16ALT，RMM 舍入仍未验证；这并非整个 CVA6 核的签核。"
+    },
+    {
+      "title": "Antmicro details Kenning 1.0 model conversion and Zephyr trace analysis",
+      "url": "https://antmicro.com/blog/2026/12/kenning-1-0-0-release",
+      "source": "Antmicro Blog",
+      "publishedAt": "2026-12-17",
+      "addedAt": "2026-12-18T07:55:46.242616+00:00",
+      "summary": "Antmicro’s technical report explains Kenning 1.0.0 model conversion chains, expanded AI runtime support and Zephelin integration for Zephyr traces in benchmark reports. A RISC-V target example connects model evaluation with runtime and resource analysis. The article was published December 17; the linked stable software release was published November 10.",
+      "author": "",
+      "relevanceScore": 5,
+      "tags": [
+        "RISC-V",
+        "AI",
+        "Toolchain",
+        "Benchmarking",
+        "Zephyr"
+      ],
+      "language": "en",
+      "sourceTier": "trusted",
+      "reviewStatus": "curated",
+      "curated": true,
+      "titleZh": "Antmicro 详解 Kenning 1.0 模型转换与 Zephyr 跟踪分析",
+      "summaryZh": "Antmicro 的技术报告介绍 Kenning 1.0.0 的模型转换链、扩展的 AI 运行时支持，以及通过 Zephelin 将 Zephyr 跟踪集成到基准报告的流程。RISC-V 目标平台示例将模型评估与运行时、资源分析相结合。文章发表于 12 月 17 日，链接的稳定软件版本则于 11 月 10 日发布。"
     },
     {
       "title": "CHIPS Alliance explains near-uniform constrained randomization in Verilator",
@@ -5114,6 +5160,7 @@
     "Open Compute Project News",
     "OpenHW / CVA6 (GitHub)",
     "OpenHW / HPDcache (GitHub)",
+    "OpenHW Foundation / CVFPU",
     "OpenHW Foundation / Eclipse Foundation Canada",
     "OpenHW Foundation News",
     "OpenHW TV",
