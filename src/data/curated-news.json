@@ -3,6 +3,30 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "Antmicro adds vertical ports to its open PCB signal-integrity flow",
+      "titleZh": "Antmicro 为开源 PCB 信号完整性流程加入垂直端口",
+      "url": "https://antmicro.com/blog/2026/12/support-for-vertical-ports-in-antmicro-si-simulation-flow",
+      "source": "Antmicro",
+      "publishedAt": "2026-12-21",
+      "summary": "Antmicro extends its si-wrapper, gerber2ems and openEMS workflow with vertical ports referenced to nearby ground pins, addressing cases such as rotated and through-hole pads. The flow also checks target interface frequency and impedance. In its Jetson Orin baseboard example, Antmicro reports automated setup for 79 of 89 differential pairs; ten needed minor manual adjustments.",
+      "summaryZh": "Antmicro 为基于 si-wrapper、gerber2ems 与 openEMS 的流程加入以附近接地引脚为参考的垂直端口，适用于旋转焊盘、通孔焊盘等情况。流程还可检查接口目标频率与阻抗。Antmicro 报告，在 Jetson Orin 底板示例的 89 对差分线中，79 对实现自动设置，另 10 对需要少量手动调整。",
+      "tags": [
+        "EDA",
+        "Simulation",
+        "PCB",
+        "Open Hardware"
+      ],
+      "sourceTier": "trusted",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-23T07:38:18.309262+00:00",
+      "dateEvidence": {
+        "url": "https://antmicro.com/blog/2026/12/support-for-vertical-ports-in-antmicro-si-simulation-flow",
+        "locator": "Full original article read; visible Dec21,2026 date, article:published_time, datePublished and canonical agree. Linked si-wrapper and gerber2ems repositories cross-checked. 79/89 result attributed to Antmicro simulation example; no physical validation or universal accuracy claim.",
+        "checkedAt": "2026-12-23"
+      }
+    },
+    {
       "title": "OpenHW releases CVFPU 1.0.0 with scoped TRL-5 verification evidence",
       "titleZh": "OpenHW 发布 CVFPU 1.0.0 及限定配置的 TRL-5 验证证据",
       "url": "https://github.com/openhwfoundation/cvfpu/releases/tag/v1.0.0",
