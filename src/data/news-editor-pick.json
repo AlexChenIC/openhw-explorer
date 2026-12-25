@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-23",
+  "reviewedOn": "2026-12-26",
   "digestUpdatedAt": "2026-12-23T07:38:18.457Z",
   "pick": {
-    "url": "https://github.com/openhwfoundation/cvfpu/releases/tag/v1.0.0",
-    "selectedOn": "2026-12-18",
-    "expiresOn": "2026-12-25",
+    "url": "https://antmicro.com/blog/2026/12/support-for-vertical-ports-in-antmicro-si-simulation-flow",
+    "selectedOn": "2026-12-26",
+    "expiresOn": "2027-01-02",
     "reason": {
-      "en": "A directly relevant OpenHW integration milestone: paired RTL and UVM releases publish configuration-scoped verification evidence and interface migration requirements, with explicit exclusions that help engineers judge reuse.",
-      "zh": "直接关联 OpenHW 集成的里程碑：配套 RTL 与 UVM 版本公开限定配置的验证证据及接口迁移要求，并明确排除范围，便于工程师判断复用条件。"
+      "en": "A practical open EDA workflow: vertical ports reference nearby ground pins and extend PCB signal-integrity analysis to difficult pad geometries. The published 89-pair example makes the automation limits explicit.",
+      "zh": "可实践的开源 EDA 流程：垂直端口以附近接地引脚为参考，将 PCB 信号完整性分析扩展到复杂焊盘形状。公开的 89 对差分线示例明确说明了自动化的适用边界。"
     }
   }
 }
