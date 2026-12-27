@@ -3,6 +3,29 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "RISC-V publishes Zibi 1.0 after branch-immediate ratification",
+      "titleZh": "RISC-V 发布已获批准的 Zibi 1.0 立即数条件分支规范",
+      "url": "https://github.com/riscv/zibi/releases/tag/v1.0",
+      "source": "RISC-V International / Zibi",
+      "publishedAt": "2026-12-04",
+      "summary": "RISC-V published Zibi 1.0 on December 4 after Board ratification on December 3. The extension adds BEQI and BNEI for RV32 and RV64, comparing an integer register directly with -1 or an immediate from 1 to 31. The tagged specification defines branch encoding and behavior; processor and toolchain support must be checked separately.",
+      "summaryZh": "RISC-V 于 12 月 4 日发布 Zibi 1.0，此前董事会已于 12 月 3 日批准该扩展。规范为 RV32 和 RV64 增加 BEQI 与 BNEI 指令，可直接比较整数寄存器与 -1 或 1 至 31 的立即数，并按比较结果执行条件分支。带标签的规范明确了指令编码与行为；具体处理器和工具链的支持仍须分别核查。",
+      "tags": [
+        "RISC-V",
+        "ISA",
+        "Standards"
+      ],
+      "sourceTier": "official",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-27T08:08:36.044796+00:00",
+      "dateEvidence": {
+        "url": "https://github.com/riscv/zibi/releases/tag/v1.0",
+        "locator": "Full GitHub release metadata: published_at=2026-12-04T03:19:32Z, draft=false/prerelease=false. Entire src/unpriv/zibi.adoc at v1.0 (0495cd1) read for RV32/RV64, BEQI/BNEI and comparands -1/1..31. RISC-V Tech Journal December3 entry and official Ratified Extensions table independently confirm Board ratification, distinct from December4 release publication. No processor/toolchain delivery or performance result inferred.",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    {
       "title": "Antmicro adds vertical ports to its open PCB signal-integrity flow",
       "titleZh": "Antmicro 为开源 PCB 信号完整性流程加入垂直端口",
       "url": "https://antmicro.com/blog/2026/12/support-for-vertical-ports-in-antmicro-si-simulation-flow",
