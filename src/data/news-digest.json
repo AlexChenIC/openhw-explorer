@@ -1,9 +1,9 @@
 {
-  "weekOf": "2026-12-23",
-  "generatedAt": "2026-12-23T07:38:18.457Z",
+  "weekOf": "2026-12-27",
+  "generatedAt": "2026-12-27T08:08:36.202Z",
   "stats": {
-    "totalRelevant": 188,
-    "totalSources": 68,
+    "totalRelevant": 189,
+    "totalSources": 69,
     "topTags": [
       {
         "tag": "EDA",
@@ -11,7 +11,7 @@
       },
       {
         "tag": "RISC-V",
-        "count": 58
+        "count": 59
       },
       {
         "tag": "Verification",
@@ -94,7 +94,7 @@
         "zh": "RISC-V 生态"
       },
       "icon": "cpu",
-      "count": 63,
+      "count": 64,
       "items": [
         {
           "title": "Antmicro and Nuvoton advance NPCR1 OpenTitan support in Renode",
@@ -1111,6 +1111,27 @@
       "highlightRank": 12,
       "titleZh": "Tenstorrent tt-metal v0.75.0 推进 Quasar、Blackhole、TT-NN 与模型流程",
       "summaryZh": "Tenstorrent 发布 tt-metal v0.75.0，这是其开放 AI accelerator stack 的最新正式版；更新覆盖 Quasar 与 Blackhole 的 LLK、Metalium、TT-NN 改动，SFPU accuracy 与 tiny-tile 支持、trace/fabric 改进、fused MoE 与 SDPA 修复，以及 Llama、Qwen、Kimi、Gemma、DeepSeek 等 workload 的 model bring-up。"
+    },
+    {
+      "title": "RISC-V publishes Zibi 1.0 after branch-immediate ratification",
+      "url": "https://github.com/riscv/zibi/releases/tag/v1.0",
+      "source": "RISC-V International / Zibi",
+      "publishedAt": "2026-12-04",
+      "addedAt": "2026-12-27T08:08:36.044796+00:00",
+      "summary": "RISC-V published Zibi 1.0 on December 4 after Board ratification on December 3. The extension adds BEQI and BNEI for RV32 and RV64, comparing an integer register directly with -1 or an immediate from 1 to 31. The tagged specification defines branch encoding and behavior; processor and toolchain support must be checked separately.",
+      "author": "",
+      "relevanceScore": 5,
+      "tags": [
+        "RISC-V",
+        "ISA",
+        "Standards"
+      ],
+      "language": "en",
+      "sourceTier": "official",
+      "reviewStatus": "curated",
+      "curated": true,
+      "titleZh": "RISC-V 发布已获批准的 Zibi 1.0 立即数条件分支规范",
+      "summaryZh": "RISC-V 于 12 月 4 日发布 Zibi 1.0，此前董事会已于 12 月 3 日批准该扩展。规范为 RV32 和 RV64 增加 BEQI 与 BNEI 指令，可直接比较整数寄存器与 -1 或 1 至 31 的立即数，并按比较结果执行条件分支。带标签的规范明确了指令编码与行为；具体处理器和工具链的支持仍须分别核查。"
     },
     {
       "title": "Antmicro adds vertical ports to its open PCB signal-integrity flow",
@@ -5192,6 +5213,7 @@
     "RISC-V ISA Manual (GitHub)",
     "RISC-V International",
     "RISC-V International / CERN",
+    "RISC-V International / Zibi",
     "RISC-V International news",
     "RISC-V Summit Europe 2026",
     "Tenstorrent / TT-Metalium (GitHub)",
