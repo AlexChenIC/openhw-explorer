@@ -3,6 +3,54 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "Antmicro details DSLX improvements for XLS hardware synthesis",
+      "titleZh": "Antmicro 详解 XLS 硬件综合的 DSLX 改进",
+      "url": "https://antmicro.com/blog/2026/12/xls-usability-improvements-for-agentic-flows",
+      "source": "Antmicro",
+      "publishedAt": "2026-12-28",
+      "summary": "Antmicro’s December 28 report explains DSLX compile-time loops and conditionals, plus a standard-library enumerate function that can be lowered to XLS IR. Upstream records place these merges in January–May 2026. The linked peek channel operation and string-trace formatting remain open pull requests; the report is not a new stable XLS release.",
+      "summaryZh": "Antmicro 的 12 月 28 日技术报告介绍 DSLX 的编译期循环、条件选择，以及可转换为 XLS 中间表示的标准库 enumerate 函数。上游记录显示，这些改动已于 2026 年 1 至 5 月合并。文中链接的 peek 通道操作与字符串跟踪格式化仍是未合并的拉取请求；该报告并非新的 XLS 稳定版发布。",
+      "tags": [
+        "EDA",
+        "XLS",
+        "High-Level Synthesis",
+        "DSLX"
+      ],
+      "sourceTier": "trusted",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-29T07:33:46.952625+00:00",
+      "dateEvidence": {
+        "url": "https://antmicro.com/blog/2026/12/xls-usability-improvements-for-agentic-flows",
+        "locator": "Full original article read; visible Dec28,2026, article:published_time, datePublished and canonical agree. Original google/xls PR3703/3268/3626/4021/4022 merge metadata and descriptions corroborate compile-time constructs and IR-lowerable enumerate (January-May2026). PR3954 and PR5067 remain OPEN/unmerged on December29; no delivered peek/string-trace or agent productivity/performance claim. PR2652 also checked, merged October2025.",
+        "checkedAt": "2026-12-29"
+      }
+    },
+    {
+      "title": "Antmicro documents Topwrap libraries, IP-XACT and experimental plugins",
+      "titleZh": "Antmicro 介绍 Topwrap 组件库、IP-XACT 与实验性插件",
+      "url": "https://antmicro.com/blog/2026/12/topwraps-library-support-and-initial-plugin-system",
+      "source": "Antmicro",
+      "publishedAt": "2026-12-03",
+      "summary": "Antmicro’s December 3 report details Topwrap’s FuseSoC-based libraries for local or Git-hosted IP, IEEE 1685-2022 IP-XACT import/export and an initial plugin system. Renode and Omnibus plugins illustrate toolchain integration, while the plugin API remains experimental. The linked stable 0.8.0 release was published September 25; the article is a later engineering walkthrough.",
+      "summaryZh": "Antmicro 的 12 月 3 日技术报告介绍 Topwrap 基于 FuseSoC 的本地或 Git 托管 IP 组件库、IEEE 1685-2022 IP-XACT 导入导出，以及初步插件机制。Renode 和 Omnibus 插件展示工具链集成方式，但插件 API 仍处于实验阶段。链接的 0.8.0 稳定版已于 9 月 25 日发布，本文是后续工程实践介绍。",
+      "tags": [
+        "EDA",
+        "Topwrap",
+        "SoC/IP",
+        "IP-XACT"
+      ],
+      "sourceTier": "trusted",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2026-12-29T07:33:46.952625+00:00",
+      "dateEvidence": {
+        "url": "https://antmicro.com/blog/2026/12/topwraps-library-support-and-initial-plugin-system",
+        "locator": "Full original article read; visible Dec3,2026 date, article:published_time and canonical agree. Full official v0.8.0 release metadata/notes: published_at=2026-09-25T09:59:49Z, prerelease=false; libraries, IEEE1685-2022 frontend/backend and initial extensions plugin mechanism documented. Original library documentation corroborates CAPI2/local/Git packaging; article explicitly marks plugin API experimental and links Renode/Omnibus examples. No December release or mature-plugin claim.",
+        "checkedAt": "2026-12-29"
+      }
+    },
+    {
       "title": "RISC-V publishes Zibi 1.0 after branch-immediate ratification",
       "titleZh": "RISC-V 发布已获批准的 Zibi 1.0 立即数条件分支规范",
       "url": "https://github.com/riscv/zibi/releases/tag/v1.0",
