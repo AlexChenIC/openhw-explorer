@@ -1,9 +1,9 @@
 {
-  "weekOf": "2026-12-29",
-  "generatedAt": "2026-12-29T07:33:47.105Z",
+  "weekOf": "2027-01-01",
+  "generatedAt": "2027-01-01T09:23:27.763Z",
   "stats": {
-    "totalRelevant": 191,
-    "totalSources": 69,
+    "totalRelevant": 192,
+    "totalSources": 70,
     "topTags": [
       {
         "tag": "EDA",
@@ -11,7 +11,7 @@
       },
       {
         "tag": "RISC-V",
-        "count": 59
+        "count": 60
       },
       {
         "tag": "Verification",
@@ -94,7 +94,7 @@
         "zh": "RISC-V 生态"
       },
       "icon": "cpu",
-      "count": 64,
+      "count": 65,
       "items": [
         {
           "title": "Antmicro and Nuvoton advance NPCR1 OpenTitan support in Renode",
@@ -1111,6 +1111,29 @@
       "highlightRank": 12,
       "titleZh": "Tenstorrent tt-metal v0.75.0 推进 Quasar、Blackhole、TT-NN 与模型流程",
       "summaryZh": "Tenstorrent 发布 tt-metal v0.75.0，这是其开放 AI accelerator stack 的最新正式版；更新覆盖 Quasar 与 Blackhole 的 LLK、Metalium、TT-NN 改动，SFPU accuracy 与 tiny-tile 支持、trace/fabric 改进、fused MoE 与 SDPA 修复，以及 Llama、Qwen、Kimi、Gemma、DeepSeek 等 workload 的 model bring-up。"
+    },
+    {
+      "title": "EPCC compares SIMD and tensor operand delivery on ET-SoC-1",
+      "url": "https://arxiv.org/abs/2611.01045",
+      "source": "EPCC, University of Edinburgh / Richard Neale and Nick Brown",
+      "publishedAt": "2026-10-31",
+      "addedAt": "2027-01-01T09:23:03.368745+00:00",
+      "summary": "An EPCC study compares packed-single SIMD and TensorFMA32 kernels on ET-SoC-1, using the same eight-lane arithmetic datapath. At 600 MHz and a 2048-cubed sGEMM problem, the authors report 777 and 2,676 GFLOP/s respectively, excluding host-device transfers. The accelerator uses proprietary vector/tensor operations rather than standard RVV. Detailed stall-counter validation remains future work.",
+      "author": "",
+      "relevanceScore": 5,
+      "tags": [
+        "RISC-V",
+        "HPC",
+        "Accelerator",
+        "Benchmarking",
+        "ET-SoC-1"
+      ],
+      "language": "en",
+      "sourceTier": "official",
+      "reviewStatus": "curated",
+      "curated": true,
+      "titleZh": "EPCC 对比 ET-SoC-1 的 SIMD 与张量操作数供给",
+      "summaryZh": "EPCC 的研究在 ET-SoC-1 上对比使用相同八路算术数据通路的 packed-single SIMD 与 TensorFMA32 内核。在 600 MHz、2048 立方规模的单精度矩阵乘法测试中，作者报告的吞吐量分别为 777 和 2,676 GFLOP/s，不含主机与设备间的数据传输。该加速器使用专有向量及张量操作，并非标准 RVV。通过详细停顿计数器验证瓶颈仍是后续工作。"
     },
     {
       "title": "Antmicro details DSLX improvements for XLS hardware synthesis",
@@ -5226,6 +5249,7 @@
     "Caliptra (GitHub)",
     "Chipyard (GitHub)",
     "City University of Hong Kong / RISC-V Summit China",
+    "EPCC, University of Edinburgh / Richard Neale and Nick Brown",
     "Eclipse Foundation / Open Community Experience / 10xEngineers",
     "FOSSi Foundation",
     "FOSSi Foundation / Latch-Up 2026",
