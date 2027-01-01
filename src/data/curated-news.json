@@ -3,6 +3,31 @@
   "_usage": "每次更新添加 1-5 条真正值得关注的内容即可，不为数量凑条目。必填: title/url/source/addedAt/summary/tags。可选: titleZh/summaryZh/sourceTier/language(en|zh|other)。构建时会合并进 news-digest.json。",
   "items": [
     {
+      "title": "EPCC compares SIMD and tensor operand delivery on ET-SoC-1",
+      "titleZh": "EPCC 对比 ET-SoC-1 的 SIMD 与张量操作数供给",
+      "url": "https://arxiv.org/abs/2611.01045",
+      "source": "EPCC, University of Edinburgh / Richard Neale and Nick Brown",
+      "publishedAt": "2026-10-31",
+      "summary": "An EPCC study compares packed-single SIMD and TensorFMA32 kernels on ET-SoC-1, using the same eight-lane arithmetic datapath. At 600 MHz and a 2048-cubed sGEMM problem, the authors report 777 and 2,676 GFLOP/s respectively, excluding host-device transfers. The accelerator uses proprietary vector/tensor operations rather than standard RVV. Detailed stall-counter validation remains future work.",
+      "summaryZh": "EPCC 的研究在 ET-SoC-1 上对比使用相同八路算术数据通路的 packed-single SIMD 与 TensorFMA32 内核。在 600 MHz、2048 立方规模的单精度矩阵乘法测试中，作者报告的吞吐量分别为 777 和 2,676 GFLOP/s，不含主机与设备间的数据传输。该加速器使用专有向量及张量操作，并非标准 RVV。通过详细停顿计数器验证瓶颈仍是后续工作。",
+      "tags": [
+        "RISC-V",
+        "HPC",
+        "Accelerator",
+        "Benchmarking",
+        "ET-SoC-1"
+      ],
+      "sourceTier": "official",
+      "language": "en",
+      "reviewStatus": "curated",
+      "addedAt": "2027-01-01T09:23:03.368745+00:00",
+      "dateEvidence": {
+        "url": "https://arxiv.org/abs/2611.01045",
+        "locator": "Original v1 submission history: October31,2026 15:36:17UTC; retain first-publication date, not arXiv identifier month or November20SC26 event date. Full accepted-paper HTML read: sectionsI,IV,V/tableII andVI support custom non-RVV operations,600MHz/32shires,777/2676GFLOP/s at2048^3 excludingPCIe transfers; no generic power/GPU superiority or proven stall-source claim. Full EPCC November19 report and officialSC26 agenda/proceedings corroborate authorship/topic. Historical materially missing research backfill, not January1 hardware release.",
+        "checkedAt": "2027-01-01"
+      }
+    },
+    {
       "title": "Antmicro details DSLX improvements for XLS hardware synthesis",
       "titleZh": "Antmicro 详解 XLS 硬件综合的 DSLX 改进",
       "url": "https://antmicro.com/blog/2026/12/xls-usability-improvements-for-agentic-flows",
