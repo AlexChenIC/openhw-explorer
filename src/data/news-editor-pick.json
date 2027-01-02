@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "reviewedOn": "2027-01-01",
+  "reviewedOn": "2027-01-02",
   "digestUpdatedAt": "2027-01-01T09:23:27.763Z",
   "pick": {
-    "url": "https://antmicro.com/blog/2026/12/support-for-vertical-ports-in-antmicro-si-simulation-flow",
-    "selectedOn": "2026-12-26",
-    "expiresOn": "2027-01-02",
+    "url": "https://github.com/openhwfoundation/cvfpu/releases/tag/v1.0.0",
+    "selectedOn": "2027-01-02",
+    "expiresOn": "2027-01-09",
     "reason": {
-      "en": "A practical open EDA workflow: vertical ports reference nearby ground pins and extend PCB signal-integrity analysis to difficult pad geometries. The published 89-pair example makes the automation limits explicit.",
-      "zh": "可实践的开源 EDA 流程：垂直端口以附近接地引脚为参考，将 PCB 信号完整性分析扩展到复杂焊盘形状。公开的 89 对差分线示例明确说明了自动化的适用边界。"
+      "en": "Tagged RTL and UVM, with a public testplan, coverage and waivers, provide concrete integration evidence. Verification is scoped to the CVA6 cv64a60ax FPU wrapper; RMM rounding remains unverified.",
+      "zh": "带标签的 RTL 与 UVM，以及公开的测试计划、覆盖率和豁免记录，为集成提供具体依据。验证范围限定为 CVA6 cv64a60ax 配置的 FPU 包装模块；RMM 舍入仍未验证。"
     }
   }
 }
